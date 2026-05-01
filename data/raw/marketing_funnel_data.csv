@@ -1,0 +1,1201 @@
+user_id,date,channel,campaign,stage,visited_flag,lead_flag,qualified_flag,customer_flag,revenue,session_duration,device_type,country
+U0790,2024-01-01,Email,Campaign A,Visitor,1,0,0,0,0,131,Mobile,India
+U1136,2024-01-01,Google Ads,Campaign B,Visitor,1,0,0,0,0,153,Desktop,India
+U0195,2024-01-01,Email,Campaign C,Visitor,1,0,0,0,0,63,Tablet,India
+U0507,2024-01-01,Organic Search,Campaign D,Visitor,1,0,0,0,0,264,Desktop,India
+U0595,2024-01-01,LinkedIn,Campaign E,Visitor,1,0,0,0,0,249,Desktop,India
+U0866,2024-01-02,Email,Campaign E,Visitor,1,0,0,0,0,205,Tablet,United Kingdom
+U0598,2024-01-02,Organic Search,Campaign C,Visitor,1,0,0,0,0,98,Desktop,United States
+U0906,2024-01-02,Email,Campaign A,Visitor,1,0,0,0,0,232,Desktop,United States
+U0423,2024-01-02,Organic Search,Campaign E,Visitor,1,0,0,0,0,168,Desktop,India
+U1010,2024-01-02,Organic Search,Campaign D,Visitor,1,0,0,0,0,112,Desktop,India
+U0543,2024-01-03,Referral,Campaign A,Lead,1,1,0,0,0,127,Desktop,India
+U0272,2024-01-03,Google Ads,Campaign A,Visitor,1,0,0,0,0,59,Mobile,India
+U0962,2024-01-03,Email,Campaign E,Qualified Lead,1,1,1,0,0,176,Mobile,India
+U1121,2024-01-03,Google Ads,Campaign A,Visitor,1,0,0,0,0,151,Desktop,United States
+U0185,2024-01-03,Google Ads,Campaign A,Visitor,1,0,0,0,0,275,Desktop,United Kingdom
+U0150,2024-01-03,Email,Campaign B,Visitor,1,0,0,0,0,106,Mobile,United Kingdom
+U0260,2024-01-03,Google Ads,Campaign C,Visitor,1,0,0,0,0,228,Mobile,Canada
+U1187,2024-01-03,Organic Search,Campaign D,Lead,1,1,0,0,0,66,Mobile,India
+U0067,2024-01-03,Referral,Campaign A,Visitor,1,0,0,0,0,173,Desktop,Australia
+U1191,2024-01-03,Organic Search,Campaign A,Visitor,1,0,0,0,0,111,Mobile,India
+U0478,2024-01-04,LinkedIn,Campaign B,Visitor,1,0,0,0,0,253,Desktop,United States
+U1060,2024-01-04,Google Ads,Campaign D,Visitor,1,0,0,0,0,220,Desktop,Canada
+U0358,2024-01-04,Google Ads,Campaign E,Visitor,1,0,0,0,0,124,Desktop,India
+U0593,2024-01-04,Organic Search,Campaign C,Visitor,1,0,0,0,0,101,Desktop,India
+U0540,2024-01-04,Organic Search,Campaign C,Visitor,1,0,0,0,0,187,Desktop,India
+U0132,2024-01-04,Google Ads,Campaign E,Visitor,1,0,0,0,0,112,Mobile,United States
+U1091,2024-01-04,LinkedIn,Campaign C,Visitor,1,0,0,0,0,288,Mobile,India
+U1126,2024-01-05,Email,Campaign E,Visitor,1,0,0,0,0,151,Desktop,India
+U0718,2024-01-05,LinkedIn,Campaign B,Visitor,1,0,0,0,0,147,Desktop,Australia
+U0099,2024-01-05,Google Ads,Campaign E,Visitor,1,0,0,0,0,225,Desktop,United Kingdom
+U0159,2024-01-05,Organic Search,Campaign B,Visitor,1,0,0,0,0,167,Desktop,India
+U0735,2024-01-05,Google Ads,Campaign C,Qualified Lead,1,1,1,0,0,186,Desktop,India
+U0690,2024-01-06,Google Ads,Campaign E,Visitor,1,0,0,0,0,48,Desktop,India
+U0288,2024-01-06,LinkedIn,Campaign C,Visitor,1,0,0,0,0,175,Desktop,India
+U0155,2024-01-06,Organic Search,Campaign D,Visitor,1,0,0,0,0,214,Desktop,India
+U0035,2024-01-06,LinkedIn,Campaign A,Visitor,1,0,0,0,0,110,Mobile,India
+U0541,2024-01-06,LinkedIn,Campaign A,Visitor,1,0,0,0,0,262,Desktop,India
+U0671,2024-01-06,LinkedIn,Campaign A,Visitor,1,0,0,0,0,81,Mobile,United Kingdom
+U0853,2024-01-06,Email,Campaign C,Qualified Lead,1,1,1,0,0,227,Desktop,India
+U0887,2024-01-06,Referral,Campaign C,Visitor,1,0,0,0,0,115,Desktop,India
+U0241,2024-01-07,Email,Campaign C,Visitor,1,0,0,0,0,167,Desktop,India
+U0127,2024-01-07,Organic Search,Campaign D,Visitor,1,0,0,0,0,153,Mobile,India
+U0929,2024-01-07,Email,Campaign C,Lead,1,1,0,0,0,211,Mobile,Canada
+U0583,2024-01-07,Organic Search,Campaign C,Visitor,1,0,0,0,0,68,Desktop,United Kingdom
+U1078,2024-01-07,Email,Campaign B,Visitor,1,0,0,0,0,59,Mobile,India
+U1181,2024-01-07,LinkedIn,Campaign E,Qualified Lead,1,1,1,0,0,128,Mobile,Canada
+U0060,2024-01-07,Email,Campaign B,Lead,1,1,0,0,0,207,Desktop,Canada
+U0221,2024-01-07,Organic Search,Campaign C,Visitor,1,0,0,0,0,211,Desktop,United Kingdom
+U0638,2024-01-07,Organic Search,Campaign E,Visitor,1,0,0,0,0,191,Desktop,United States
+U0087,2024-01-08,Organic Search,Campaign A,Visitor,1,0,0,0,0,310,Desktop,India
+U0068,2024-01-08,Google Ads,Campaign D,Visitor,1,0,0,0,0,233,Desktop,India
+U0387,2024-01-08,Google Ads,Campaign C,Lead,1,1,0,0,0,211,Mobile,India
+U0945,2024-01-08,Referral,Campaign B,Visitor,1,0,0,0,0,113,Desktop,India
+U0432,2024-01-08,Google Ads,Campaign B,Visitor,1,0,0,0,0,140,Mobile,United States
+U0349,2024-01-08,Referral,Campaign A,Qualified Lead,1,1,1,0,0,246,Desktop,India
+U0340,2024-01-08,Google Ads,Campaign C,Visitor,1,0,0,0,0,259,Desktop,India
+U1045,2024-01-08,Email,Campaign B,Visitor,1,0,0,0,0,157,Mobile,United States
+U0776,2024-01-08,Email,Campaign D,Visitor,1,0,0,0,0,191,Desktop,India
+U0872,2024-01-09,LinkedIn,Campaign A,Lead,1,1,0,0,0,57,Desktop,India
+U0492,2024-01-09,Google Ads,Campaign B,Visitor,1,0,0,0,0,149,Desktop,Australia
+U0631,2024-01-09,Google Ads,Campaign A,Visitor,1,0,0,0,0,113,Mobile,India
+U0943,2024-01-09,Organic Search,Campaign E,Lead,1,1,0,0,0,89,Tablet,United Kingdom
+U0404,2024-01-09,Google Ads,Campaign D,Visitor,1,0,0,0,0,208,Desktop,India
+U1119,2024-01-09,Organic Search,Campaign E,Visitor,1,0,0,0,0,241,Desktop,United States
+U0057,2024-01-09,LinkedIn,Campaign E,Visitor,1,0,0,0,0,89,Tablet,United States
+U0730,2024-01-10,Organic Search,Campaign E,Visitor,1,0,0,0,0,152,Desktop,India
+U1100,2024-01-10,Organic Search,Campaign B,Visitor,1,0,0,0,0,58,Desktop,Canada
+U0123,2024-01-10,Google Ads,Campaign D,Visitor,1,0,0,0,0,206,Desktop,India
+U0693,2024-01-10,Referral,Campaign C,Visitor,1,0,0,0,0,146,Desktop,India
+U0807,2024-01-11,Organic Search,Campaign C,Visitor,1,0,0,0,0,139,Desktop,India
+U0179,2024-01-11,Email,Campaign A,Visitor,1,0,0,0,0,179,Desktop,Australia
+U0114,2024-01-11,Email,Campaign A,Lead,1,1,0,0,0,106,Tablet,Canada
+U0692,2024-01-11,Organic Search,Campaign E,Visitor,1,0,0,0,0,163,Mobile,India
+U0898,2024-01-11,Google Ads,Campaign D,Visitor,1,0,0,0,0,213,Desktop,United States
+U0289,2024-01-11,Google Ads,Campaign C,Visitor,1,0,0,0,0,283,Desktop,United Kingdom
+U0309,2024-01-11,Referral,Campaign E,Qualified Lead,1,1,1,0,0,199,Desktop,India
+U0980,2024-01-11,Organic Search,Campaign B,Visitor,1,0,0,0,0,159,Desktop,India
+U0581,2024-01-11,Organic Search,Campaign E,Visitor,1,0,0,0,0,119,Desktop,India
+U0759,2024-01-11,Organic Search,Campaign A,Visitor,1,0,0,0,0,155,Desktop,United Kingdom
+U0257,2024-01-12,Referral,Campaign B,Visitor,1,0,0,0,0,162,Mobile,India
+U1055,2024-01-12,Google Ads,Campaign D,Visitor,1,0,0,0,0,171,Desktop,United States
+U0314,2024-01-12,Organic Search,Campaign E,Visitor,1,0,0,0,0,185,Desktop,India
+U0706,2024-01-13,Organic Search,Campaign B,Visitor,1,0,0,0,0,193,Mobile,India
+U1194,2024-01-13,Email,Campaign C,Visitor,1,0,0,0,0,247,Desktop,Australia
+U0634,2024-01-13,Email,Campaign D,Qualified Lead,1,1,1,0,0,119,Mobile,India
+U0263,2024-01-13,Email,Campaign C,Visitor,1,0,0,0,0,180,Mobile,Canada
+U0880,2024-01-14,Google Ads,Campaign A,Visitor,1,0,0,0,0,160,Mobile,Canada
+U0799,2024-01-14,Referral,Campaign E,Qualified Lead,1,1,1,0,0,225,Desktop,India
+U0836,2024-01-14,Email,Campaign A,Visitor,1,0,0,0,0,133,Desktop,India
+U0277,2024-01-14,Google Ads,Campaign B,Lead,1,1,0,0,0,106,Mobile,India
+U0787,2024-01-15,Organic Search,Campaign C,Visitor,1,0,0,0,0,15,Mobile,India
+U0964,2024-01-15,Google Ads,Campaign D,Visitor,1,0,0,0,0,195,Desktop,India
+U0170,2024-01-15,Organic Search,Campaign D,Visitor,1,0,0,0,0,177,Desktop,India
+U1182,2024-01-15,LinkedIn,Campaign B,Visitor,1,0,0,0,0,200,Desktop,United States
+U0109,2024-01-15,Organic Search,Campaign A,Visitor,1,0,0,0,0,227,Desktop,United Kingdom
+U0996,2024-01-15,Referral,Campaign E,Visitor,1,0,0,0,0,209,Desktop,India
+U0628,2024-01-15,LinkedIn,Campaign E,Visitor,1,0,0,0,0,271,Desktop,India
+U0004,2024-01-15,Email,Campaign E,Visitor,1,0,0,0,0,213,Desktop,India
+U0173,2024-01-15,Organic Search,Campaign B,Visitor,1,0,0,0,0,71,Mobile,United Kingdom
+U0149,2024-01-16,Organic Search,Campaign E,Visitor,1,0,0,0,0,221,Mobile,India
+U0650,2024-01-16,Organic Search,Campaign D,Lead,1,1,0,0,0,132,Desktop,India
+U1123,2024-01-16,Organic Search,Campaign A,Visitor,1,0,0,0,0,132,Desktop,India
+U0367,2024-01-16,LinkedIn,Campaign E,Qualified Lead,1,1,1,0,0,170,Mobile,United States
+U0967,2024-01-16,LinkedIn,Campaign E,Visitor,1,0,0,0,0,87,Mobile,India
+U1154,2024-01-16,Google Ads,Campaign E,Visitor,1,0,0,0,0,201,Desktop,India
+U1117,2024-01-16,Email,Campaign C,Visitor,1,0,0,0,0,229,Desktop,India
+U0840,2024-01-16,Email,Campaign B,Visitor,1,0,0,0,0,162,Desktop,Australia
+U0283,2024-01-17,Organic Search,Campaign B,Visitor,1,0,0,0,0,157,Mobile,India
+U0418,2024-01-17,Google Ads,Campaign C,Lead,1,1,0,0,0,132,Tablet,United States
+U0165,2024-01-17,Google Ads,Campaign B,Lead,1,1,0,0,0,158,Desktop,United Kingdom
+U0841,2024-01-17,Google Ads,Campaign C,Lead,1,1,0,0,0,192,Desktop,United Kingdom
+U0815,2024-01-17,Email,Campaign B,Visitor,1,0,0,0,0,137,Mobile,India
+U0559,2024-01-17,Email,Campaign D,Lead,1,1,0,0,0,143,Desktop,India
+U0573,2024-01-17,Email,Campaign A,Visitor,1,0,0,0,0,186,Desktop,United Kingdom
+U0266,2024-01-17,Email,Campaign C,Visitor,1,0,0,0,0,112,Mobile,India
+U1074,2024-01-18,Referral,Campaign A,Visitor,1,0,0,0,0,88,Mobile,India
+U1132,2024-01-18,Google Ads,Campaign B,Visitor,1,0,0,0,0,119,Mobile,Canada
+U0191,2024-01-18,Organic Search,Campaign D,Visitor,1,0,0,0,0,197,Desktop,United Kingdom
+U0335,2024-01-18,Organic Search,Campaign E,Visitor,1,0,0,0,0,95,Desktop,Australia
+U0809,2024-01-19,LinkedIn,Campaign E,Visitor,1,0,0,0,0,183,Desktop,India
+U0431,2024-01-19,Email,Campaign B,Visitor,1,0,0,0,0,42,Mobile,India
+U0680,2024-01-19,Email,Campaign E,Visitor,1,0,0,0,0,157,Mobile,India
+U0679,2024-01-19,Google Ads,Campaign C,Lead,1,1,0,0,0,195,Mobile,India
+U0578,2024-01-19,Organic Search,Campaign D,Visitor,1,0,0,0,0,225,Desktop,India
+U1199,2024-01-19,Organic Search,Campaign C,Visitor,1,0,0,0,0,153,Desktop,India
+U0421,2024-01-20,Google Ads,Campaign A,Lead,1,1,0,0,0,63,Mobile,United States
+U0247,2024-01-21,Organic Search,Campaign C,Visitor,1,0,0,0,0,200,Desktop,India
+U0280,2024-01-21,Google Ads,Campaign D,Visitor,1,0,0,0,0,248,Desktop,United States
+U0278,2024-01-21,Email,Campaign C,Lead,1,1,0,0,0,179,Desktop,Canada
+U1005,2024-01-21,Email,Campaign B,Visitor,1,0,0,0,0,162,Desktop,United States
+U0461,2024-01-21,Organic Search,Campaign E,Visitor,1,0,0,0,0,174,Desktop,United States
+U1076,2024-01-22,Google Ads,Campaign B,Visitor,1,0,0,0,0,247,Desktop,India
+U0171,2024-01-22,Google Ads,Campaign E,Visitor,1,0,0,0,0,158,Tablet,India
+U0527,2024-01-22,Google Ads,Campaign D,Visitor,1,0,0,0,0,239,Desktop,United States
+U0660,2024-01-22,Referral,Campaign E,Visitor,1,0,0,0,0,64,Mobile,United States
+U0763,2024-01-22,Organic Search,Campaign B,Visitor,1,0,0,0,0,134,Mobile,India
+U0816,2024-01-22,Referral,Campaign C,Visitor,1,0,0,0,0,214,Desktop,Australia
+U1024,2024-01-23,Email,Campaign C,Visitor,1,0,0,0,0,180,Mobile,India
+U0396,2024-01-23,Email,Campaign C,Qualified Lead,1,1,1,0,0,240,Desktop,United States
+U1111,2024-01-23,Organic Search,Campaign E,Visitor,1,0,0,0,0,245,Desktop,India
+U1109,2024-01-23,LinkedIn,Campaign D,Visitor,1,0,0,0,0,294,Desktop,United States
+U0687,2024-01-23,LinkedIn,Campaign A,Visitor,1,0,0,0,0,134,Mobile,Canada
+U0998,2024-01-23,Google Ads,Campaign C,Visitor,1,0,0,0,0,262,Desktop,United States
+U0586,2024-01-23,LinkedIn,Campaign C,Visitor,1,0,0,0,0,172,Desktop,United Kingdom
+U1116,2024-01-23,Google Ads,Campaign C,Qualified Lead,1,1,1,0,0,92,Desktop,Australia
+U0328,2024-01-23,LinkedIn,Campaign C,Visitor,1,0,0,0,0,104,Desktop,United States
+U1028,2024-01-23,Google Ads,Campaign C,Lead,1,1,0,0,0,145,Desktop,India
+U0970,2024-01-23,Email,Campaign E,Visitor,1,0,0,0,0,224,Desktop,India
+U0707,2024-01-23,Google Ads,Campaign A,Qualified Lead,1,1,1,0,0,112,Desktop,India
+U0537,2024-01-24,Referral,Campaign B,Visitor,1,0,0,0,0,177,Desktop,Canada
+U0189,2024-01-24,Email,Campaign B,Visitor,1,0,0,0,0,94,Desktop,Australia
+U0923,2024-01-24,Email,Campaign E,Qualified Lead,1,1,1,0,0,199,Desktop,India
+U1141,2024-01-24,Organic Search,Campaign C,Visitor,1,0,0,0,0,119,Mobile,India
+U0091,2024-01-25,Organic Search,Campaign E,Visitor,1,0,0,0,0,310,Desktop,India
+U0497,2024-01-25,Organic Search,Campaign B,Visitor,1,0,0,0,0,192,Desktop,Canada
+U0058,2024-01-25,Email,Campaign B,Lead,1,1,0,0,0,250,Tablet,United Kingdom
+U0142,2024-01-25,Referral,Campaign D,Visitor,1,0,0,0,0,172,Mobile,India
+U0622,2024-01-25,LinkedIn,Campaign C,Customer,1,1,1,1,99,53,Mobile,India
+U0966,2024-01-25,Organic Search,Campaign E,Visitor,1,0,0,0,0,293,Desktop,India
+U0516,2024-01-25,Referral,Campaign A,Visitor,1,0,0,0,0,116,Desktop,India
+U0845,2024-01-25,LinkedIn,Campaign A,Lead,1,1,0,0,0,12,Desktop,Canada
+U1125,2024-01-25,LinkedIn,Campaign A,Visitor,1,0,0,0,0,181,Desktop,Canada
+U0545,2024-01-25,Organic Search,Campaign D,Qualified Lead,1,1,1,0,0,109,Mobile,India
+U0974,2024-01-25,Email,Campaign A,Visitor,1,0,0,0,0,160,Tablet,India
+U0136,2024-01-26,Google Ads,Campaign E,Visitor,1,0,0,0,0,140,Desktop,Canada
+U0812,2024-01-26,Email,Campaign D,Lead,1,1,0,0,0,107,Desktop,United States
+U1188,2024-01-26,Organic Search,Campaign A,Visitor,1,0,0,0,0,86,Desktop,India
+U0395,2024-01-26,Organic Search,Campaign A,Visitor,1,0,0,0,0,162,Desktop,Canada
+U0422,2024-01-27,Organic Search,Campaign D,Visitor,1,0,0,0,0,180,Mobile,India
+U0562,2024-01-27,Email,Campaign D,Visitor,1,0,0,0,0,159,Mobile,United States
+U0411,2024-01-27,Email,Campaign A,Visitor,1,0,0,0,0,145,Tablet,United Kingdom
+U0033,2024-01-27,Organic Search,Campaign C,Visitor,1,0,0,0,0,214,Desktop,India
+U0373,2024-01-27,Email,Campaign A,Visitor,1,0,0,0,0,165,Desktop,India
+U0572,2024-01-27,LinkedIn,Campaign D,Lead,1,1,0,0,0,10,Mobile,India
+U0470,2024-01-27,Referral,Campaign B,Visitor,1,0,0,0,0,184,Mobile,United Kingdom
+U0439,2024-01-27,Email,Campaign C,Lead,1,1,0,0,0,206,Desktop,India
+U0786,2024-01-28,Google Ads,Campaign B,Visitor,1,0,0,0,0,114,Mobile,India
+U0488,2024-01-28,LinkedIn,Campaign D,Visitor,1,0,0,0,0,212,Desktop,India
+U0981,2024-01-28,Email,Campaign A,Lead,1,1,0,0,0,204,Desktop,India
+U0475,2024-01-28,Email,Campaign B,Visitor,1,0,0,0,0,196,Tablet,Australia
+U0673,2024-01-28,Google Ads,Campaign C,Lead,1,1,0,0,0,206,Mobile,India
+U1198,2024-01-28,Google Ads,Campaign C,Lead,1,1,0,0,0,140,Desktop,India
+U0932,2024-01-28,Organic Search,Campaign E,Visitor,1,0,0,0,0,124,Mobile,Canada
+U0158,2024-01-29,Referral,Campaign E,Visitor,1,0,0,0,0,86,Mobile,United Kingdom
+U0047,2024-01-29,Google Ads,Campaign A,Lead,1,1,0,0,0,166,Desktop,Canada
+U0460,2024-01-29,LinkedIn,Campaign D,Qualified Lead,1,1,1,0,0,132,Desktop,India
+U0553,2024-01-29,Google Ads,Campaign B,Lead,1,1,0,0,0,158,Desktop,India
+U0901,2024-01-29,Organic Search,Campaign A,Visitor,1,0,0,0,0,236,Desktop,Australia
+U0639,2024-01-29,LinkedIn,Campaign A,Customer,1,1,1,1,199,90,Mobile,India
+U0778,2024-01-29,Organic Search,Campaign E,Visitor,1,0,0,0,0,68,Desktop,India
+U1157,2024-01-30,Organic Search,Campaign C,Lead,1,1,0,0,0,180,Desktop,India
+U0802,2024-01-30,Google Ads,Campaign C,Visitor,1,0,0,0,0,186,Desktop,India
+U1064,2024-01-30,Organic Search,Campaign D,Visitor,1,0,0,0,0,295,Desktop,India
+U0080,2024-01-30,Organic Search,Campaign E,Visitor,1,0,0,0,0,15,Tablet,India
+U1022,2024-01-31,Google Ads,Campaign E,Visitor,1,0,0,0,0,194,Desktop,India
+U0356,2024-01-31,Referral,Campaign C,Visitor,1,0,0,0,0,103,Desktop,United States
+U0823,2024-01-31,Organic Search,Campaign A,Visitor,1,0,0,0,0,153,Desktop,United Kingdom
+U0143,2024-02-01,Organic Search,Campaign E,Visitor,1,0,0,0,0,120,Desktop,United States
+U1165,2024-02-01,Referral,Campaign B,Visitor,1,0,0,0,0,119,Desktop,India
+U0499,2024-02-01,Organic Search,Campaign B,Visitor,1,0,0,0,0,202,Desktop,United States
+U0187,2024-02-01,Email,Campaign C,Visitor,1,0,0,0,0,72,Mobile,India
+U0615,2024-02-02,Organic Search,Campaign E,Visitor,1,0,0,0,0,91,Mobile,India
+U0963,2024-02-02,Referral,Campaign E,Visitor,1,0,0,0,0,168,Mobile,India
+U0282,2024-02-02,Email,Campaign A,Lead,1,1,0,0,0,224,Mobile,United Kingdom
+U1052,2024-02-02,Referral,Campaign E,Visitor,1,0,0,0,0,163,Mobile,United Kingdom
+U0351,2024-02-03,Google Ads,Campaign C,Visitor,1,0,0,0,0,136,Desktop,India
+U0354,2024-02-03,Google Ads,Campaign E,Visitor,1,0,0,0,0,95,Mobile,India
+U0927,2024-02-03,Organic Search,Campaign E,Visitor,1,0,0,0,0,142,Desktop,India
+U1138,2024-02-03,Google Ads,Campaign E,Visitor,1,0,0,0,0,188,Desktop,United States
+U0554,2024-02-03,Google Ads,Campaign D,Visitor,1,0,0,0,0,188,Desktop,Canada
+U0298,2024-02-03,LinkedIn,Campaign C,Visitor,1,0,0,0,0,109,Mobile,United States
+U0391,2024-02-03,Referral,Campaign A,Visitor,1,0,0,0,0,213,Mobile,India
+U0034,2024-02-04,Organic Search,Campaign A,Visitor,1,0,0,0,0,87,Tablet,India
+U1114,2024-02-04,Email,Campaign D,Visitor,1,0,0,0,0,173,Desktop,India
+U0636,2024-02-04,Organic Search,Campaign A,Visitor,1,0,0,0,0,139,Tablet,India
+U0542,2024-02-04,Referral,Campaign C,Visitor,1,0,0,0,0,96,Mobile,India
+U0834,2024-02-05,Google Ads,Campaign B,Visitor,1,0,0,0,0,250,Desktop,United Kingdom
+U0569,2024-02-05,Referral,Campaign D,Visitor,1,0,0,0,0,47,Mobile,Australia
+U0368,2024-02-05,Organic Search,Campaign B,Visitor,1,0,0,0,0,176,Mobile,India
+U0222,2024-02-05,Google Ads,Campaign E,Customer,1,1,1,1,199,269,Desktop,India
+U0916,2024-02-05,Google Ads,Campaign D,Visitor,1,0,0,0,0,136,Desktop,United States
+U0110,2024-02-05,Organic Search,Campaign C,Visitor,1,0,0,0,0,209,Mobile,Australia
+U0160,2024-02-06,Google Ads,Campaign D,Visitor,1,0,0,0,0,185,Desktop,Canada
+U0055,2024-02-06,Google Ads,Campaign D,Visitor,1,0,0,0,0,169,Mobile,India
+U0028,2024-02-06,Referral,Campaign A,Visitor,1,0,0,0,0,190,Desktop,United Kingdom
+U1029,2024-02-06,Organic Search,Campaign A,Visitor,1,0,0,0,0,165,Desktop,Canada
+U0113,2024-02-06,Organic Search,Campaign A,Visitor,1,0,0,0,0,267,Desktop,United States
+U0935,2024-02-06,Google Ads,Campaign E,Visitor,1,0,0,0,0,158,Mobile,Australia
+U1178,2024-02-06,Email,Campaign C,Visitor,1,0,0,0,0,111,Desktop,India
+U0767,2024-02-07,LinkedIn,Campaign E,Visitor,1,0,0,0,0,287,Tablet,India
+U0520,2024-02-07,Organic Search,Campaign E,Visitor,1,0,0,0,0,148,Desktop,United Kingdom
+U0326,2024-02-07,Organic Search,Campaign D,Visitor,1,0,0,0,0,220,Desktop,United States
+U0331,2024-02-07,Organic Search,Campaign C,Visitor,1,0,0,0,0,83,Mobile,United States
+U0699,2024-02-07,Google Ads,Campaign C,Visitor,1,0,0,0,0,181,Desktop,Australia
+U0200,2024-02-07,Google Ads,Campaign A,Lead,1,1,0,0,0,87,Desktop,United Kingdom
+U0003,2024-02-07,Google Ads,Campaign E,Lead,1,1,0,0,0,10,Mobile,United States
+U0229,2024-02-07,Google Ads,Campaign A,Visitor,1,0,0,0,0,116,Desktop,India
+U0104,2024-02-08,Organic Search,Campaign E,Visitor,1,0,0,0,0,187,Mobile,United States
+U1056,2024-02-08,Email,Campaign A,Visitor,1,0,0,0,0,233,Desktop,Canada
+U0701,2024-02-08,Email,Campaign C,Lead,1,1,0,0,0,153,Desktop,India
+U0048,2024-02-08,LinkedIn,Campaign C,Visitor,1,0,0,0,0,237,Mobile,India
+U0090,2024-02-08,LinkedIn,Campaign B,Visitor,1,0,0,0,0,130,Desktop,India
+U0603,2024-02-08,LinkedIn,Campaign D,Visitor,1,0,0,0,0,132,Desktop,India
+U0214,2024-02-08,Email,Campaign D,Lead,1,1,0,0,0,183,Desktop,United States
+U1039,2024-02-08,LinkedIn,Campaign D,Visitor,1,0,0,0,0,148,Tablet,Canada
+U0863,2024-02-08,Google Ads,Campaign B,Visitor,1,0,0,0,0,297,Desktop,India
+U0868,2024-02-09,Google Ads,Campaign A,Visitor,1,0,0,0,0,233,Desktop,India
+U0009,2024-02-09,Organic Search,Campaign D,Visitor,1,0,0,0,0,185,Desktop,United States
+U1090,2024-02-09,Referral,Campaign C,Visitor,1,0,0,0,0,207,Desktop,United States
+U0621,2024-02-09,Organic Search,Campaign C,Visitor,1,0,0,0,0,279,Desktop,India
+U0487,2024-02-09,Google Ads,Campaign A,Lead,1,1,0,0,0,110,Desktop,India
+U1155,2024-02-10,Email,Campaign A,Visitor,1,0,0,0,0,159,Desktop,United Kingdom
+U1107,2024-02-10,Organic Search,Campaign E,Visitor,1,0,0,0,0,141,Mobile,United States
+U0738,2024-02-11,Referral,Campaign C,Visitor,1,0,0,0,0,203,Desktop,India
+U1040,2024-02-11,Google Ads,Campaign E,Visitor,1,0,0,0,0,130,Desktop,India
+U0027,2024-02-11,Google Ads,Campaign D,Lead,1,1,0,0,0,46,Mobile,United States
+U0316,2024-02-12,Organic Search,Campaign B,Visitor,1,0,0,0,0,99,Desktop,India
+U1185,2024-02-12,LinkedIn,Campaign D,Qualified Lead,1,1,1,0,0,153,Desktop,India
+U1017,2024-02-12,Organic Search,Campaign C,Visitor,1,0,0,0,0,147,Mobile,India
+U0733,2024-02-12,Email,Campaign C,Visitor,1,0,0,0,0,163,Desktop,Canada
+U0199,2024-02-12,Google Ads,Campaign B,Visitor,1,0,0,0,0,143,Tablet,United States
+U0592,2024-02-12,Email,Campaign E,Qualified Lead,1,1,1,0,0,123,Desktop,India
+U0557,2024-02-13,Google Ads,Campaign E,Visitor,1,0,0,0,0,229,Desktop,Australia
+U1162,2024-02-13,LinkedIn,Campaign C,Visitor,1,0,0,0,0,173,Desktop,India
+U0856,2024-02-13,Google Ads,Campaign E,Visitor,1,0,0,0,0,161,Mobile,India
+U0803,2024-02-13,Google Ads,Campaign A,Visitor,1,0,0,0,0,249,Desktop,India
+U0163,2024-02-14,Organic Search,Campaign D,Visitor,1,0,0,0,0,125,Mobile,United Kingdom
+U0612,2024-02-14,Email,Campaign E,Visitor,1,0,0,0,0,207,Desktop,India
+U1166,2024-02-14,Organic Search,Campaign C,Visitor,1,0,0,0,0,278,Desktop,United States
+U1161,2024-02-14,Organic Search,Campaign B,Lead,1,1,0,0,0,96,Mobile,Canada
+U0210,2024-02-15,Organic Search,Campaign E,Lead,1,1,0,0,0,150,Desktop,India
+U0814,2024-02-15,Referral,Campaign A,Visitor,1,0,0,0,0,102,Mobile,United Kingdom
+U0584,2024-02-15,Organic Search,Campaign E,Visitor,1,0,0,0,0,179,Tablet,Canada
+U0870,2024-02-15,Google Ads,Campaign D,Lead,1,1,0,0,0,225,Desktop,United States
+U0043,2024-02-16,Organic Search,Campaign A,Visitor,1,0,0,0,0,108,Desktop,Australia
+U0290,2024-02-16,Google Ads,Campaign E,Visitor,1,0,0,0,0,239,Desktop,India
+U0370,2024-02-16,Organic Search,Campaign A,Qualified Lead,1,1,1,0,0,212,Desktop,India
+U0647,2024-02-16,Organic Search,Campaign A,Visitor,1,0,0,0,0,145,Tablet,United States
+U0564,2024-02-16,Google Ads,Campaign A,Lead,1,1,0,0,0,65,Mobile,Canada
+U0416,2024-02-16,LinkedIn,Campaign E,Lead,1,1,0,0,0,98,Mobile,United Kingdom
+U0942,2024-02-17,Email,Campaign A,Visitor,1,0,0,0,0,194,Desktop,Australia
+U0936,2024-02-17,Email,Campaign E,Visitor,1,0,0,0,0,163,Desktop,United States
+U0495,2024-02-17,LinkedIn,Campaign B,Visitor,1,0,0,0,0,166,Desktop,United Kingdom
+U1143,2024-02-17,Google Ads,Campaign E,Visitor,1,0,0,0,0,67,Mobile,United Kingdom
+U0031,2024-02-17,Organic Search,Campaign D,Visitor,1,0,0,0,0,87,Mobile,United States
+U0449,2024-02-17,Organic Search,Campaign A,Visitor,1,0,0,0,0,125,Desktop,India
+U0911,2024-02-17,Referral,Campaign A,Visitor,1,0,0,0,0,239,Mobile,Canada
+U0862,2024-02-17,LinkedIn,Campaign A,Lead,1,1,0,0,0,130,Desktop,India
+U1177,2024-02-17,LinkedIn,Campaign C,Visitor,1,0,0,0,0,177,Desktop,India
+U0458,2024-02-18,LinkedIn,Campaign D,Lead,1,1,0,0,0,215,Desktop,India
+U0789,2024-02-18,Referral,Campaign A,Visitor,1,0,0,0,0,171,Mobile,Canada
+U0450,2024-02-18,Organic Search,Campaign E,Visitor,1,0,0,0,0,170,Tablet,United Kingdom
+U0590,2024-02-19,LinkedIn,Campaign B,Lead,1,1,0,0,0,152,Desktop,India
+U0556,2024-02-19,LinkedIn,Campaign A,Visitor,1,0,0,0,0,154,Mobile,India
+U0698,2024-02-19,Google Ads,Campaign E,Visitor,1,0,0,0,0,154,Desktop,India
+U0919,2024-02-19,Email,Campaign A,Visitor,1,0,0,0,0,283,Desktop,India
+U1004,2024-02-19,Referral,Campaign D,Visitor,1,0,0,0,0,197,Desktop,India
+U0079,2024-02-19,Email,Campaign C,Visitor,1,0,0,0,0,191,Desktop,Canada
+U0077,2024-02-19,Organic Search,Campaign C,Lead,1,1,0,0,0,123,Desktop,Canada
+U1133,2024-02-20,Google Ads,Campaign A,Visitor,1,0,0,0,0,55,Mobile,India
+U0830,2024-02-20,Organic Search,Campaign B,Visitor,1,0,0,0,0,132,Mobile,India
+U0312,2024-02-20,Email,Campaign E,Qualified Lead,1,1,1,0,0,187,Mobile,United States
+U0357,2024-02-21,Organic Search,Campaign C,Visitor,1,0,0,0,0,120,Desktop,India
+U0343,2024-02-21,Organic Search,Campaign C,Visitor,1,0,0,0,0,215,Desktop,India
+U0579,2024-02-21,Email,Campaign E,Qualified Lead,1,1,1,0,0,248,Desktop,India
+U0015,2024-02-21,Email,Campaign D,Visitor,1,0,0,0,0,101,Desktop,United States
+U0905,2024-02-21,Google Ads,Campaign A,Visitor,1,0,0,0,0,192,Desktop,United States
+U0971,2024-02-21,Google Ads,Campaign D,Lead,1,1,0,0,0,136,Desktop,Canada
+U0240,2024-02-21,Organic Search,Campaign E,Visitor,1,0,0,0,0,94,Mobile,United Kingdom
+U0307,2024-02-21,LinkedIn,Campaign C,Visitor,1,0,0,0,0,232,Desktop,India
+U0858,2024-02-22,LinkedIn,Campaign B,Lead,1,1,0,0,0,42,Mobile,United Kingdom
+U0485,2024-02-22,Referral,Campaign E,Customer,1,1,1,1,199,123,Mobile,Australia
+U0982,2024-02-22,Referral,Campaign E,Visitor,1,0,0,0,0,234,Desktop,India
+U0355,2024-02-22,Organic Search,Campaign C,Visitor,1,0,0,0,0,157,Desktop,India
+U1180,2024-02-22,Email,Campaign E,Visitor,1,0,0,0,0,33,Mobile,United States
+U0506,2024-02-22,Google Ads,Campaign A,Visitor,1,0,0,0,0,191,Desktop,India
+U0137,2024-02-23,Email,Campaign D,Lead,1,1,0,0,0,168,Tablet,United Kingdom
+U0206,2024-02-23,Organic Search,Campaign B,Visitor,1,0,0,0,0,113,Mobile,United States
+U0381,2024-02-23,LinkedIn,Campaign B,Visitor,1,0,0,0,0,171,Mobile,India
+U0462,2024-02-23,LinkedIn,Campaign C,Visitor,1,0,0,0,0,113,Desktop,United States
+U1124,2024-02-23,Email,Campaign B,Visitor,1,0,0,0,0,196,Mobile,India
+U0403,2024-02-23,Email,Campaign D,Visitor,1,0,0,0,0,134,Desktop,United States
+U0030,2024-02-23,Email,Campaign E,Visitor,1,0,0,0,0,140,Desktop,India
+U0649,2024-02-23,Email,Campaign C,Visitor,1,0,0,0,0,10,Mobile,United States
+U0575,2024-02-23,Email,Campaign C,Visitor,1,0,0,0,0,205,Mobile,Australia
+U0530,2024-02-23,Organic Search,Campaign E,Lead,1,1,0,0,0,108,Desktop,India
+U0924,2024-02-23,LinkedIn,Campaign B,Visitor,1,0,0,0,0,208,Desktop,India
+U1068,2024-02-23,Email,Campaign A,Lead,1,1,0,0,0,187,Desktop,United States
+U0226,2024-02-24,Email,Campaign A,Visitor,1,0,0,0,0,200,Desktop,United Kingdom
+U0897,2024-02-24,Google Ads,Campaign E,Lead,1,1,0,0,0,144,Desktop,India
+U0785,2024-02-24,Google Ads,Campaign B,Visitor,1,0,0,0,0,154,Desktop,Canada
+U0681,2024-02-24,Organic Search,Campaign E,Lead,1,1,0,0,0,165,Mobile,United States
+U1186,2024-02-24,Organic Search,Campaign E,Visitor,1,0,0,0,0,131,Desktop,United States
+U0775,2024-02-24,Email,Campaign E,Visitor,1,0,0,0,0,75,Mobile,India
+U0736,2024-02-24,Google Ads,Campaign A,Visitor,1,0,0,0,0,100,Mobile,India
+U0267,2024-02-24,Organic Search,Campaign A,Visitor,1,0,0,0,0,163,Desktop,United States
+U0141,2024-02-24,Email,Campaign A,Visitor,1,0,0,0,0,205,Tablet,United Kingdom
+U1168,2024-02-25,Organic Search,Campaign A,Visitor,1,0,0,0,0,179,Mobile,India
+U0984,2024-02-25,LinkedIn,Campaign B,Lead,1,1,0,0,0,222,Desktop,United Kingdom
+U0918,2024-02-25,Google Ads,Campaign C,Visitor,1,0,0,0,0,59,Mobile,Canada
+U0655,2024-02-25,Organic Search,Campaign A,Visitor,1,0,0,0,0,232,Desktop,United Kingdom
+U1075,2024-02-26,Referral,Campaign C,Visitor,1,0,0,0,0,61,Mobile,Canada
+U1025,2024-02-26,Email,Campaign C,Visitor,1,0,0,0,0,176,Desktop,India
+U0407,2024-02-26,Google Ads,Campaign E,Visitor,1,0,0,0,0,204,Desktop,India
+U0999,2024-02-26,Google Ads,Campaign A,Visitor,1,0,0,0,0,264,Desktop,Australia
+U1080,2024-02-26,Google Ads,Campaign B,Visitor,1,0,0,0,0,159,Desktop,India
+U0459,2024-02-27,Organic Search,Campaign D,Visitor,1,0,0,0,0,157,Mobile,India
+U0224,2024-02-27,LinkedIn,Campaign D,Visitor,1,0,0,0,0,182,Tablet,United States
+U0045,2024-02-27,Referral,Campaign C,Visitor,1,0,0,0,0,194,Desktop,India
+U0531,2024-02-27,Organic Search,Campaign C,Visitor,1,0,0,0,0,116,Desktop,India
+U0670,2024-02-27,Organic Search,Campaign E,Visitor,1,0,0,0,0,43,Desktop,India
+U0376,2024-02-28,LinkedIn,Campaign A,Visitor,1,0,0,0,0,223,Desktop,India
+U0386,2024-02-28,LinkedIn,Campaign D,Visitor,1,0,0,0,0,182,Desktop,Australia
+U0198,2024-02-28,LinkedIn,Campaign C,Visitor,1,0,0,0,0,182,Desktop,India
+U0524,2024-02-28,Email,Campaign D,Visitor,1,0,0,0,0,134,Desktop,United States
+U0743,2024-02-28,Google Ads,Campaign A,Visitor,1,0,0,0,0,192,Desktop,Canada
+U0410,2024-02-28,Email,Campaign D,Visitor,1,0,0,0,0,205,Desktop,United States
+U0144,2024-02-28,Referral,Campaign C,Visitor,1,0,0,0,0,192,Mobile,Canada
+U0641,2024-02-28,Organic Search,Campaign E,Visitor,1,0,0,0,0,204,Mobile,India
+U0893,2024-02-28,Google Ads,Campaign E,Visitor,1,0,0,0,0,218,Desktop,United States
+U1140,2024-02-28,Referral,Campaign A,Visitor,1,0,0,0,0,252,Desktop,India
+U0093,2024-02-28,Referral,Campaign D,Qualified Lead,1,1,1,0,0,154,Desktop,India
+U0285,2024-02-28,Email,Campaign A,Visitor,1,0,0,0,0,96,Mobile,India
+U0294,2024-02-28,Google Ads,Campaign A,Visitor,1,0,0,0,0,203,Desktop,United States
+U0951,2024-02-28,Email,Campaign A,Qualified Lead,1,1,1,0,0,228,Desktop,United Kingdom
+U0174,2024-02-29,Google Ads,Campaign E,Visitor,1,0,0,0,0,276,Mobile,United Kingdom
+U0363,2024-02-29,Organic Search,Campaign D,Visitor,1,0,0,0,0,233,Desktop,India
+U1032,2024-03-01,LinkedIn,Campaign E,Lead,1,1,0,0,0,134,Mobile,United States
+U0902,2024-03-01,Google Ads,Campaign E,Lead,1,1,0,0,0,112,Mobile,India
+U0152,2024-03-01,Google Ads,Campaign C,Visitor,1,0,0,0,0,172,Tablet,Canada
+U0829,2024-03-01,Google Ads,Campaign D,Visitor,1,0,0,0,0,114,Desktop,United Kingdom
+U0938,2024-03-01,LinkedIn,Campaign E,Visitor,1,0,0,0,0,17,Tablet,Canada
+U0939,2024-03-01,LinkedIn,Campaign A,Visitor,1,0,0,0,0,131,Desktop,United States
+U1146,2024-03-01,Google Ads,Campaign A,Visitor,1,0,0,0,0,84,Desktop,Australia
+U0523,2024-03-01,Organic Search,Campaign A,Visitor,1,0,0,0,0,189,Desktop,India
+U0192,2024-03-02,Google Ads,Campaign C,Visitor,1,0,0,0,0,118,Mobile,United States
+U0161,2024-03-02,Email,Campaign E,Visitor,1,0,0,0,0,89,Desktop,United States
+U0457,2024-03-02,LinkedIn,Campaign B,Visitor,1,0,0,0,0,169,Desktop,India
+U0153,2024-03-02,Organic Search,Campaign A,Visitor,1,0,0,0,0,144,Tablet,India
+U0882,2024-03-02,Organic Search,Campaign B,Visitor,1,0,0,0,0,208,Desktop,India
+U0720,2024-03-03,Organic Search,Campaign B,Visitor,1,0,0,0,0,124,Mobile,India
+U1115,2024-03-03,Organic Search,Campaign E,Visitor,1,0,0,0,0,173,Desktop,India
+U0011,2024-03-03,Organic Search,Campaign D,Lead,1,1,0,0,0,123,Mobile,United Kingdom
+U0429,2024-03-03,LinkedIn,Campaign A,Visitor,1,0,0,0,0,126,Desktop,Canada
+U0204,2024-03-03,Referral,Campaign C,Visitor,1,0,0,0,0,234,Mobile,United Kingdom
+U0166,2024-03-03,LinkedIn,Campaign A,Lead,1,1,0,0,0,98,Mobile,United Kingdom
+U0268,2024-03-03,Google Ads,Campaign A,Visitor,1,0,0,0,0,183,Desktop,United Kingdom
+U0115,2024-03-03,LinkedIn,Campaign B,Visitor,1,0,0,0,0,91,Mobile,India
+U0102,2024-03-04,Organic Search,Campaign E,Visitor,1,0,0,0,0,126,Mobile,United Kingdom
+U1106,2024-03-04,Organic Search,Campaign E,Visitor,1,0,0,0,0,123,Desktop,United Kingdom
+U0784,2024-03-05,Google Ads,Campaign C,Lead,1,1,0,0,0,293,Desktop,Australia
+U0372,2024-03-05,LinkedIn,Campaign E,Visitor,1,0,0,0,0,155,Mobile,United States
+U1013,2024-03-05,LinkedIn,Campaign E,Visitor,1,0,0,0,0,107,Desktop,United States
+U0124,2024-03-05,Email,Campaign B,Visitor,1,0,0,0,0,137,Desktop,India
+U0652,2024-03-06,Google Ads,Campaign E,Customer,1,1,1,1,249,169,Mobile,United Kingdom
+U0760,2024-03-06,Referral,Campaign A,Visitor,1,0,0,0,0,132,Mobile,India
+U0190,2024-03-06,Email,Campaign E,Qualified Lead,1,1,1,0,0,245,Mobile,Australia
+U0481,2024-03-06,Referral,Campaign C,Visitor,1,0,0,0,0,90,Mobile,India
+U0930,2024-03-06,Organic Search,Campaign C,Visitor,1,0,0,0,0,200,Desktop,Australia
+U0594,2024-03-06,Organic Search,Campaign E,Visitor,1,0,0,0,0,135,Mobile,India
+U0519,2024-03-06,Google Ads,Campaign B,Visitor,1,0,0,0,0,199,Desktop,Canada
+U0125,2024-03-07,Referral,Campaign C,Visitor,1,0,0,0,0,135,Mobile,United Kingdom
+U0106,2024-03-07,Organic Search,Campaign B,Visitor,1,0,0,0,0,95,Desktop,United Kingdom
+U0313,2024-03-07,Organic Search,Campaign E,Qualified Lead,1,1,1,0,0,260,Mobile,United Kingdom
+U1057,2024-03-07,Google Ads,Campaign B,Visitor,1,0,0,0,0,132,Mobile,India
+U0819,2024-03-07,Email,Campaign B,Visitor,1,0,0,0,0,125,Tablet,Australia
+U0757,2024-03-07,Google Ads,Campaign C,Visitor,1,0,0,0,0,194,Mobile,United States
+U0755,2024-03-08,Organic Search,Campaign A,Visitor,1,0,0,0,0,170,Mobile,India
+U0167,2024-03-08,LinkedIn,Campaign D,Lead,1,1,0,0,0,245,Desktop,United States
+U0714,2024-03-08,Organic Search,Campaign E,Visitor,1,0,0,0,0,160,Desktop,India
+U0097,2024-03-08,Email,Campaign C,Visitor,1,0,0,0,0,96,Desktop,India
+U0610,2024-03-08,Google Ads,Campaign A,Visitor,1,0,0,0,0,214,Tablet,United States
+U1027,2024-03-08,LinkedIn,Campaign C,Visitor,1,0,0,0,0,163,Desktop,India
+U0310,2024-03-08,Organic Search,Campaign A,Visitor,1,0,0,0,0,198,Tablet,India
+U0947,2024-03-08,Email,Campaign C,Visitor,1,0,0,0,0,220,Mobile,India
+U0336,2024-03-08,Referral,Campaign C,Lead,1,1,0,0,0,98,Desktop,India
+U0023,2024-03-08,Google Ads,Campaign B,Visitor,1,0,0,0,0,199,Desktop,United Kingdom
+U0903,2024-03-08,Google Ads,Campaign E,Visitor,1,0,0,0,0,87,Tablet,India
+U0205,2024-03-08,Organic Search,Campaign E,Visitor,1,0,0,0,0,178,Mobile,India
+U1006,2024-03-09,Google Ads,Campaign A,Lead,1,1,0,0,0,47,Desktop,India
+U0635,2024-03-09,Google Ads,Campaign C,Visitor,1,0,0,0,0,186,Desktop,India
+U0046,2024-03-09,Organic Search,Campaign C,Visitor,1,0,0,0,0,303,Desktop,India
+U1036,2024-03-09,Referral,Campaign E,Visitor,1,0,0,0,0,181,Tablet,Canada
+U0544,2024-03-09,LinkedIn,Campaign C,Lead,1,1,0,0,0,145,Desktop,India
+U1061,2024-03-09,Google Ads,Campaign B,Visitor,1,0,0,0,0,176,Mobile,India
+U0668,2024-03-09,Google Ads,Campaign E,Visitor,1,0,0,0,0,238,Desktop,Australia
+U0783,2024-03-10,Organic Search,Campaign A,Visitor,1,0,0,0,0,133,Mobile,United Kingdom
+U1044,2024-03-10,Email,Campaign B,Lead,1,1,0,0,0,136,Tablet,United States
+U0948,2024-03-10,LinkedIn,Campaign D,Visitor,1,0,0,0,0,128,Desktop,Canada
+U0193,2024-03-10,Organic Search,Campaign B,Visitor,1,0,0,0,0,180,Desktop,Canada
+U1144,2024-03-11,Google Ads,Campaign E,Visitor,1,0,0,0,0,258,Desktop,India
+U0606,2024-03-11,Google Ads,Campaign A,Lead,1,1,0,0,0,180,Desktop,United States
+U0986,2024-03-11,Referral,Campaign C,Lead,1,1,0,0,0,162,Desktop,United Kingdom
+U0016,2024-03-11,Google Ads,Campaign A,Visitor,1,0,0,0,0,145,Mobile,United Kingdom
+U1097,2024-03-11,Organic Search,Campaign A,Visitor,1,0,0,0,0,216,Desktop,Australia
+U0920,2024-03-11,LinkedIn,Campaign A,Visitor,1,0,0,0,0,93,Desktop,United States
+U1112,2024-03-11,Organic Search,Campaign B,Lead,1,1,0,0,0,116,Mobile,India
+U1077,2024-03-11,Organic Search,Campaign C,Visitor,1,0,0,0,0,184,Tablet,United States
+U1190,2024-03-12,Referral,Campaign D,Lead,1,1,0,0,0,79,Desktop,United States
+U0447,2024-03-12,Referral,Campaign C,Visitor,1,0,0,0,0,88,Mobile,Canada
+U0012,2024-03-12,Email,Campaign A,Visitor,1,0,0,0,0,145,Desktop,United States
+U0503,2024-03-12,Google Ads,Campaign B,Lead,1,1,0,0,0,222,Mobile,India
+U0978,2024-03-12,Email,Campaign D,Lead,1,1,0,0,0,125,Desktop,India
+U0549,2024-03-12,Referral,Campaign B,Visitor,1,0,0,0,0,246,Desktop,India
+U0632,2024-03-13,Organic Search,Campaign B,Visitor,1,0,0,0,0,105,Desktop,India
+U0886,2024-03-13,LinkedIn,Campaign E,Visitor,1,0,0,0,0,113,Mobile,United Kingdom
+U0710,2024-03-13,LinkedIn,Campaign E,Visitor,1,0,0,0,0,186,Mobile,Canada
+U1105,2024-03-13,Organic Search,Campaign D,Visitor,1,0,0,0,0,171,Mobile,India
+U0838,2024-03-13,LinkedIn,Campaign C,Visitor,1,0,0,0,0,239,Desktop,India
+U0674,2024-03-14,Organic Search,Campaign B,Visitor,1,0,0,0,0,119,Desktop,India
+U0081,2024-03-14,Organic Search,Campaign A,Visitor,1,0,0,0,0,116,Desktop,United States
+U0822,2024-03-14,Google Ads,Campaign D,Visitor,1,0,0,0,0,235,Desktop,India
+U1014,2024-03-14,Organic Search,Campaign B,Visitor,1,0,0,0,0,155,Desktop,United States
+U0420,2024-03-14,Organic Search,Campaign A,Visitor,1,0,0,0,0,127,Mobile,India
+U1065,2024-03-14,Organic Search,Campaign A,Visitor,1,0,0,0,0,129,Mobile,United States
+U0284,2024-03-14,Email,Campaign C,Lead,1,1,0,0,0,86,Mobile,United States
+U0474,2024-03-14,Google Ads,Campaign C,Visitor,1,0,0,0,0,146,Desktop,Canada
+U0547,2024-03-15,Email,Campaign A,Visitor,1,0,0,0,0,74,Mobile,United Kingdom
+U0230,2024-03-15,Organic Search,Campaign B,Visitor,1,0,0,0,0,50,Tablet,Canada
+U0053,2024-03-15,Organic Search,Campaign D,Visitor,1,0,0,0,0,165,Mobile,India
+U0965,2024-03-15,Google Ads,Campaign B,Visitor,1,0,0,0,0,185,Desktop,India
+U0953,2024-03-15,Email,Campaign E,Visitor,1,0,0,0,0,188,Tablet,India
+U0378,2024-03-15,Referral,Campaign A,Qualified Lead,1,1,1,0,0,92,Desktop,India
+U0203,2024-03-16,Google Ads,Campaign E,Visitor,1,0,0,0,0,181,Mobile,United States
+U0992,2024-03-16,LinkedIn,Campaign E,Visitor,1,0,0,0,0,135,Desktop,India
+U0385,2024-03-16,Google Ads,Campaign C,Lead,1,1,0,0,0,143,Mobile,India
+U1173,2024-03-16,Google Ads,Campaign E,Visitor,1,0,0,0,0,112,Mobile,Australia
+U0525,2024-03-16,Organic Search,Campaign E,Visitor,1,0,0,0,0,109,Mobile,United States
+U0442,2024-03-16,Organic Search,Campaign D,Visitor,1,0,0,0,0,162,Desktop,United States
+U0548,2024-03-17,Email,Campaign A,Visitor,1,0,0,0,0,135,Desktop,United States
+U0709,2024-03-17,Organic Search,Campaign D,Lead,1,1,0,0,0,157,Desktop,India
+U0756,2024-03-17,LinkedIn,Campaign B,Visitor,1,0,0,0,0,64,Mobile,United Kingdom
+U1062,2024-03-17,Organic Search,Campaign C,Visitor,1,0,0,0,0,163,Mobile,United States
+U1158,2024-03-17,Google Ads,Campaign D,Visitor,1,0,0,0,0,36,Mobile,India
+U0878,2024-03-17,Organic Search,Campaign A,Visitor,1,0,0,0,0,207,Desktop,India
+U0959,2024-03-17,Email,Campaign A,Visitor,1,0,0,0,0,185,Desktop,India
+U0716,2024-03-17,Email,Campaign C,Visitor,1,0,0,0,0,143,Mobile,India
+U1081,2024-03-17,LinkedIn,Campaign C,Visitor,1,0,0,0,0,202,Tablet,India
+U0669,2024-03-18,Email,Campaign E,Visitor,1,0,0,0,0,220,Mobile,United States
+U0382,2024-03-18,Email,Campaign C,Visitor,1,0,0,0,0,190,Desktop,India
+U0567,2024-03-18,LinkedIn,Campaign E,Visitor,1,0,0,0,0,131,Mobile,India
+U0731,2024-03-18,Google Ads,Campaign A,Visitor,1,0,0,0,0,174,Desktop,United Kingdom
+U0751,2024-03-18,Organic Search,Campaign C,Lead,1,1,0,0,0,138,Desktop,Australia
+U0304,2024-03-18,Email,Campaign A,Visitor,1,0,0,0,0,163,Desktop,India
+U0997,2024-03-18,Referral,Campaign B,Visitor,1,0,0,0,0,154,Desktop,India
+U0588,2024-03-19,Email,Campaign E,Visitor,1,0,0,0,0,142,Desktop,United States
+U0096,2024-03-19,Email,Campaign C,Visitor,1,0,0,0,0,176,Mobile,India
+U0646,2024-03-19,Google Ads,Campaign B,Visitor,1,0,0,0,0,83,Mobile,India
+U0169,2024-03-19,Organic Search,Campaign B,Lead,1,1,0,0,0,217,Desktop,India
+U1139,2024-03-19,Email,Campaign C,Lead,1,1,0,0,0,202,Desktop,India
+U0377,2024-03-19,Google Ads,Campaign D,Visitor,1,0,0,0,0,145,Mobile,Australia
+U0455,2024-03-19,Google Ads,Campaign D,Visitor,1,0,0,0,0,163,Desktop,India
+U0798,2024-03-19,LinkedIn,Campaign D,Visitor,1,0,0,0,0,120,Desktop,Canada
+U1099,2024-03-19,Google Ads,Campaign A,Visitor,1,0,0,0,0,158,Desktop,United States
+U0764,2024-03-19,Google Ads,Campaign D,Qualified Lead,1,1,1,0,0,196,Mobile,India
+U0909,2024-03-19,Organic Search,Campaign C,Visitor,1,0,0,0,0,126,Desktop,India
+U0719,2024-03-20,Organic Search,Campaign E,Lead,1,1,0,0,0,238,Desktop,United Kingdom
+U1170,2024-03-20,Referral,Campaign A,Lead,1,1,0,0,0,92,Desktop,India
+U1184,2024-03-20,Email,Campaign A,Visitor,1,0,0,0,0,172,Desktop,India
+U0876,2024-03-20,Organic Search,Campaign C,Visitor,1,0,0,0,0,161,Mobile,India
+U0616,2024-03-20,Organic Search,Campaign D,Visitor,1,0,0,0,0,203,Desktop,India
+U1048,2024-03-20,Google Ads,Campaign A,Visitor,1,0,0,0,0,162,Mobile,United Kingdom
+U0791,2024-03-20,Email,Campaign E,Qualified Lead,1,1,1,0,0,117,Desktop,India
+U1176,2024-03-21,Google Ads,Campaign D,Visitor,1,0,0,0,0,88,Mobile,United States
+U1131,2024-03-21,LinkedIn,Campaign B,Visitor,1,0,0,0,0,106,Desktop,United States
+U0676,2024-03-21,Google Ads,Campaign C,Visitor,1,0,0,0,0,132,Mobile,United Kingdom
+U0494,2024-03-22,Email,Campaign D,Visitor,1,0,0,0,0,226,Desktop,United States
+U0648,2024-03-22,Email,Campaign E,Lead,1,1,0,0,0,87,Desktop,India
+U0243,2024-03-22,Google Ads,Campaign A,Visitor,1,0,0,0,0,179,Desktop,India
+U0359,2024-03-22,Organic Search,Campaign D,Visitor,1,0,0,0,0,218,Desktop,India
+U0026,2024-03-22,Organic Search,Campaign D,Visitor,1,0,0,0,0,84,Mobile,India
+U0946,2024-03-22,Google Ads,Campaign A,Lead,1,1,0,0,0,234,Desktop,Canada
+U0489,2024-03-22,LinkedIn,Campaign E,Visitor,1,0,0,0,0,74,Desktop,India
+U0899,2024-03-23,Organic Search,Campaign A,Visitor,1,0,0,0,0,137,Mobile,Canada
+U0558,2024-03-23,Referral,Campaign E,Visitor,1,0,0,0,0,280,Desktop,India
+U0771,2024-03-24,Google Ads,Campaign B,Visitor,1,0,0,0,0,98,Mobile,United Kingdom
+U0172,2024-03-24,LinkedIn,Campaign B,Visitor,1,0,0,0,0,148,Tablet,India
+U0762,2024-03-24,Google Ads,Campaign D,Visitor,1,0,0,0,0,117,Mobile,United States
+U0620,2024-03-24,Organic Search,Campaign B,Visitor,1,0,0,0,0,126,Mobile,India
+U0605,2024-03-24,Email,Campaign A,Customer,1,1,1,1,299,191,Desktop,United States
+U1085,2024-03-24,LinkedIn,Campaign B,Visitor,1,0,0,0,0,258,Mobile,India
+U0704,2024-03-24,Email,Campaign C,Visitor,1,0,0,0,0,165,Desktop,India
+U0228,2024-03-24,Organic Search,Campaign A,Visitor,1,0,0,0,0,177,Mobile,India
+U0633,2024-03-25,Referral,Campaign B,Visitor,1,0,0,0,0,80,Mobile,United Kingdom
+U0078,2024-03-25,Organic Search,Campaign E,Visitor,1,0,0,0,0,120,Mobile,United States
+U0601,2024-03-25,LinkedIn,Campaign E,Visitor,1,0,0,0,0,211,Desktop,United States
+U0075,2024-03-25,Email,Campaign A,Visitor,1,0,0,0,0,174,Tablet,United States
+U1043,2024-03-25,Organic Search,Campaign B,Visitor,1,0,0,0,0,187,Desktop,India
+U0713,2024-03-25,Email,Campaign A,Visitor,1,0,0,0,0,119,Tablet,India
+U0201,2024-03-25,Google Ads,Campaign D,Visitor,1,0,0,0,0,210,Desktop,Canada
+U0777,2024-03-25,Organic Search,Campaign A,Lead,1,1,0,0,0,167,Mobile,India
+U0712,2024-03-25,LinkedIn,Campaign B,Visitor,1,0,0,0,0,92,Mobile,Australia
+U0388,2024-03-26,Organic Search,Campaign D,Visitor,1,0,0,0,0,199,Mobile,United Kingdom
+U0846,2024-03-26,Google Ads,Campaign A,Visitor,1,0,0,0,0,156,Desktop,Australia
+U0472,2024-03-26,Google Ads,Campaign E,Lead,1,1,0,0,0,195,Mobile,United Kingdom
+U0510,2024-03-26,Google Ads,Campaign A,Visitor,1,0,0,0,0,146,Mobile,United States
+U0258,2024-03-26,Organic Search,Campaign B,Lead,1,1,0,0,0,220,Desktop,United Kingdom
+U0041,2024-03-26,LinkedIn,Campaign A,Qualified Lead,1,1,1,0,0,112,Tablet,Canada
+U0056,2024-03-26,Google Ads,Campaign A,Visitor,1,0,0,0,0,56,Desktop,Australia
+U0782,2024-03-27,Organic Search,Campaign A,Visitor,1,0,0,0,0,136,Desktop,United Kingdom
+U0360,2024-03-27,Email,Campaign C,Lead,1,1,0,0,0,231,Desktop,Australia
+U0321,2024-03-27,Organic Search,Campaign E,Visitor,1,0,0,0,0,225,Desktop,Canada
+U1108,2024-03-27,Referral,Campaign A,Lead,1,1,0,0,0,157,Mobile,United States
+U0869,2024-03-27,LinkedIn,Campaign E,Lead,1,1,0,0,0,162,Desktop,Canada
+U1174,2024-03-28,Email,Campaign A,Visitor,1,0,0,0,0,218,Desktop,India
+U0855,2024-03-28,Organic Search,Campaign D,Visitor,1,0,0,0,0,88,Mobile,Australia
+U1047,2024-03-28,Organic Search,Campaign B,Visitor,1,0,0,0,0,142,Mobile,India
+U1095,2024-03-28,Google Ads,Campaign E,Visitor,1,0,0,0,0,246,Desktop,United Kingdom
+U0406,2024-03-28,Google Ads,Campaign A,Qualified Lead,1,1,1,0,0,188,Desktop,United Kingdom
+U0977,2024-03-29,Referral,Campaign C,Customer,1,1,1,1,149,150,Mobile,United Kingdom
+U0907,2024-03-29,Organic Search,Campaign C,Visitor,1,0,0,0,0,191,Desktop,India
+U0281,2024-03-29,Referral,Campaign E,Lead,1,1,0,0,0,146,Desktop,India
+U0500,2024-03-29,Google Ads,Campaign B,Visitor,1,0,0,0,0,205,Desktop,United States
+U0793,2024-03-30,Email,Campaign E,Visitor,1,0,0,0,0,239,Desktop,Canada
+U0044,2024-03-30,Google Ads,Campaign E,Visitor,1,0,0,0,0,25,Mobile,United States
+U0824,2024-03-30,Referral,Campaign D,Visitor,1,0,0,0,0,186,Desktop,India
+U0006,2024-03-30,Google Ads,Campaign D,Visitor,1,0,0,0,0,216,Desktop,India
+U0052,2024-03-30,LinkedIn,Campaign B,Visitor,1,0,0,0,0,145,Desktop,United States
+U0849,2024-03-30,Email,Campaign C,Qualified Lead,1,1,1,0,0,152,Tablet,United Kingdom
+U0780,2024-03-31,Google Ads,Campaign A,Visitor,1,0,0,0,0,189,Mobile,United States
+U0883,2024-03-31,Organic Search,Campaign A,Visitor,1,0,0,0,0,169,Desktop,United States
+U0820,2024-04-01,Organic Search,Campaign E,Visitor,1,0,0,0,0,78,Desktop,India
+U0076,2024-04-01,Google Ads,Campaign A,Visitor,1,0,0,0,0,118,Desktop,India
+U1000,2024-04-01,Referral,Campaign E,Visitor,1,0,0,0,0,53,Desktop,Australia
+U0683,2024-04-01,Organic Search,Campaign C,Visitor,1,0,0,0,0,147,Mobile,India
+U1147,2024-04-01,Google Ads,Campaign C,Qualified Lead,1,1,1,0,0,138,Mobile,Canada
+U0435,2024-04-01,LinkedIn,Campaign C,Visitor,1,0,0,0,0,156,Mobile,United States
+U1171,2024-04-02,Organic Search,Campaign C,Lead,1,1,0,0,0,122,Mobile,India
+U0237,2024-04-02,Google Ads,Campaign D,Visitor,1,0,0,0,0,106,Desktop,India
+U0188,2024-04-02,LinkedIn,Campaign B,Visitor,1,0,0,0,0,166,Mobile,India
+U0879,2024-04-02,Google Ads,Campaign E,Visitor,1,0,0,0,0,68,Mobile,India
+U0600,2024-04-02,Google Ads,Campaign B,Visitor,1,0,0,0,0,201,Tablet,India
+U1127,2024-04-02,Email,Campaign B,Visitor,1,0,0,0,0,109,Desktop,United Kingdom
+U1084,2024-04-03,Referral,Campaign A,Visitor,1,0,0,0,0,198,Desktop,India
+U0765,2024-04-03,Organic Search,Campaign B,Visitor,1,0,0,0,0,155,Mobile,India
+U0766,2024-04-03,Google Ads,Campaign A,Visitor,1,0,0,0,0,147,Desktop,India
+U0831,2024-04-03,Google Ads,Campaign D,Visitor,1,0,0,0,0,10,Desktop,United Kingdom
+U1071,2024-04-04,Organic Search,Campaign E,Lead,1,1,0,0,0,189,Desktop,United States
+U0094,2024-04-04,Google Ads,Campaign E,Visitor,1,0,0,0,0,145,Desktop,India
+U0748,2024-04-04,Email,Campaign B,Visitor,1,0,0,0,0,193,Desktop,India
+U0574,2024-04-04,LinkedIn,Campaign D,Customer,1,1,1,1,149,230,Desktop,India
+U0518,2024-04-04,LinkedIn,Campaign D,Lead,1,1,0,0,0,276,Desktop,India
+U0178,2024-04-04,Organic Search,Campaign D,Visitor,1,0,0,0,0,113,Mobile,Australia
+U0254,2024-04-04,Email,Campaign D,Lead,1,1,0,0,0,194,Desktop,India
+U1102,2024-04-04,Organic Search,Campaign A,Visitor,1,0,0,0,0,144,Desktop,Canada
+U0727,2024-04-04,Organic Search,Campaign B,Visitor,1,0,0,0,0,150,Desktop,India
+U0251,2024-04-05,Google Ads,Campaign C,Lead,1,1,0,0,0,189,Desktop,India
+U0490,2024-04-05,Google Ads,Campaign C,Visitor,1,0,0,0,0,126,Mobile,India
+U0804,2024-04-05,Email,Campaign E,Visitor,1,0,0,0,0,228,Desktop,United Kingdom
+U0627,2024-04-05,Organic Search,Campaign A,Lead,1,1,0,0,0,168,Mobile,United Kingdom
+U0440,2024-04-05,Organic Search,Campaign D,Visitor,1,0,0,0,0,210,Desktop,India
+U0975,2024-04-05,Google Ads,Campaign B,Visitor,1,0,0,0,0,222,Desktop,Canada
+U0409,2024-04-05,Organic Search,Campaign C,Visitor,1,0,0,0,0,176,Desktop,Canada
+U0758,2024-04-06,LinkedIn,Campaign C,Visitor,1,0,0,0,0,268,Desktop,India
+U1094,2024-04-06,Google Ads,Campaign B,Visitor,1,0,0,0,0,131,Mobile,India
+U1033,2024-04-06,LinkedIn,Campaign E,Lead,1,1,0,0,0,191,Mobile,United States
+U0108,2024-04-06,Google Ads,Campaign C,Visitor,1,0,0,0,0,202,Desktop,India
+U0867,2024-04-06,Organic Search,Campaign A,Visitor,1,0,0,0,0,178,Mobile,United States
+U0515,2024-04-06,Referral,Campaign A,Lead,1,1,0,0,0,197,Desktop,Australia
+U1083,2024-04-06,Organic Search,Campaign A,Visitor,1,0,0,0,0,233,Mobile,Australia
+U0715,2024-04-06,Google Ads,Campaign C,Visitor,1,0,0,0,0,125,Mobile,India
+U0587,2024-04-06,Email,Campaign A,Visitor,1,0,0,0,0,21,Mobile,Australia
+U0811,2024-04-06,Google Ads,Campaign E,Visitor,1,0,0,0,0,170,Mobile,India
+U0262,2024-04-07,Google Ads,Campaign C,Lead,1,1,0,0,0,153,Mobile,United States
+U0225,2024-04-07,Email,Campaign B,Visitor,1,0,0,0,0,141,Mobile,India
+U1118,2024-04-07,Organic Search,Campaign C,Visitor,1,0,0,0,0,196,Tablet,Australia
+U0424,2024-04-07,LinkedIn,Campaign A,Visitor,1,0,0,0,0,150,Mobile,India
+U1058,2024-04-07,LinkedIn,Campaign B,Lead,1,1,0,0,0,112,Mobile,United States
+U0535,2024-04-08,LinkedIn,Campaign C,Qualified Lead,1,1,1,0,0,125,Mobile,United States
+U0794,2024-04-08,Google Ads,Campaign A,Visitor,1,0,0,0,0,200,Mobile,India
+U0039,2024-04-08,Google Ads,Campaign D,Lead,1,1,0,0,0,114,Desktop,India
+U0995,2024-04-08,Google Ads,Campaign D,Visitor,1,0,0,0,0,117,Mobile,United Kingdom
+U0473,2024-04-08,Referral,Campaign C,Visitor,1,0,0,0,0,190,Desktop,India
+U0514,2024-04-08,Google Ads,Campaign B,Visitor,1,0,0,0,0,215,Mobile,India
+U1145,2024-04-09,Organic Search,Campaign C,Visitor,1,0,0,0,0,229,Desktop,India
+U0847,2024-04-09,Organic Search,Campaign A,Visitor,1,0,0,0,0,150,Mobile,United States
+U0689,2024-04-09,Google Ads,Campaign B,Visitor,1,0,0,0,0,102,Mobile,United States
+U0797,2024-04-09,Organic Search,Campaign B,Visitor,1,0,0,0,0,106,Desktop,India
+U0688,2024-04-09,LinkedIn,Campaign B,Visitor,1,0,0,0,0,174,Tablet,India
+U0049,2024-04-09,Google Ads,Campaign B,Qualified Lead,1,1,1,0,0,157,Mobile,India
+U0739,2024-04-09,Organic Search,Campaign B,Qualified Lead,1,1,1,0,0,159,Mobile,Australia
+U0568,2024-04-10,Organic Search,Campaign B,Visitor,1,0,0,0,0,124,Mobile,India
+U0069,2024-04-10,Referral,Campaign E,Visitor,1,0,0,0,0,187,Mobile,United States
+U0839,2024-04-10,Email,Campaign C,Customer,1,1,1,1,249,147,Tablet,United Kingdom
+U0551,2024-04-10,Google Ads,Campaign B,Visitor,1,0,0,0,0,10,Mobile,India
+U0754,2024-04-10,Google Ads,Campaign B,Visitor,1,0,0,0,0,236,Desktop,India
+U0042,2024-04-10,Email,Campaign E,Qualified Lead,1,1,1,0,0,212,Desktop,United States
+U0894,2024-04-11,Organic Search,Campaign C,Visitor,1,0,0,0,0,200,Mobile,United Kingdom
+U0140,2024-04-11,Email,Campaign B,Lead,1,1,0,0,0,209,Desktop,Canada
+U0380,2024-04-11,Google Ads,Campaign C,Customer,1,1,1,1,249,163,Mobile,United Kingdom
+U0486,2024-04-11,Referral,Campaign A,Visitor,1,0,0,0,0,138,Desktop,United States
+U0074,2024-04-11,Referral,Campaign C,Visitor,1,0,0,0,0,151,Mobile,United Kingdom
+U0842,2024-04-12,LinkedIn,Campaign C,Lead,1,1,0,0,0,148,Desktop,United Kingdom
+U0788,2024-04-12,Referral,Campaign A,Visitor,1,0,0,0,0,69,Mobile,India
+U0828,2024-04-12,Email,Campaign B,Visitor,1,0,0,0,0,119,Tablet,Canada
+U0877,2024-04-12,Email,Campaign A,Visitor,1,0,0,0,0,182,Desktop,Australia
+U0001,2024-04-12,Organic Search,Campaign A,Visitor,1,0,0,0,0,84,Mobile,United States
+U0338,2024-04-12,Email,Campaign A,Lead,1,1,0,0,0,87,Mobile,Australia
+U0145,2024-04-12,Google Ads,Campaign C,Visitor,1,0,0,0,0,192,Desktop,India
+U0619,2024-04-12,Email,Campaign C,Visitor,1,0,0,0,0,177,Desktop,United Kingdom
+U0526,2024-04-12,Referral,Campaign C,Lead,1,1,0,0,0,96,Desktop,India
+U0183,2024-04-12,Organic Search,Campaign B,Visitor,1,0,0,0,0,204,Tablet,Australia
+U0571,2024-04-13,Google Ads,Campaign C,Visitor,1,0,0,0,0,175,Desktop,United States
+U0038,2024-04-13,Organic Search,Campaign D,Visitor,1,0,0,0,0,123,Desktop,India
+U0895,2024-04-13,Email,Campaign A,Visitor,1,0,0,0,0,132,Mobile,India
+U0037,2024-04-13,Google Ads,Campaign B,Visitor,1,0,0,0,0,87,Mobile,India
+U1067,2024-04-13,Google Ads,Campaign A,Qualified Lead,1,1,1,0,0,247,Desktop,United Kingdom
+U0642,2024-04-13,Organic Search,Campaign E,Visitor,1,0,0,0,0,261,Desktop,India
+U0626,2024-04-13,Google Ads,Campaign B,Visitor,1,0,0,0,0,153,Desktop,United States
+U0708,2024-04-13,Email,Campaign C,Visitor,1,0,0,0,0,189,Desktop,India
+U0522,2024-04-13,Organic Search,Campaign E,Lead,1,1,0,0,0,165,Desktop,India
+U0983,2024-04-14,Google Ads,Campaign E,Lead,1,1,0,0,0,170,Desktop,United Kingdom
+U0968,2024-04-14,Email,Campaign D,Visitor,1,0,0,0,0,161,Mobile,India
+U0654,2024-04-14,Organic Search,Campaign E,Visitor,1,0,0,0,0,98,Desktop,India
+U0366,2024-04-14,Google Ads,Campaign E,Visitor,1,0,0,0,0,241,Desktop,Canada
+U1189,2024-04-14,Email,Campaign A,Visitor,1,0,0,0,0,274,Desktop,India
+U0493,2024-04-15,LinkedIn,Campaign C,Visitor,1,0,0,0,0,119,Mobile,Australia
+U0796,2024-04-15,Email,Campaign E,Visitor,1,0,0,0,0,102,Tablet,India
+U0915,2024-04-15,Organic Search,Campaign E,Visitor,1,0,0,0,0,248,Desktop,India
+U0317,2024-04-15,Google Ads,Campaign E,Visitor,1,0,0,0,0,131,Desktop,India
+U0926,2024-04-15,Google Ads,Campaign C,Visitor,1,0,0,0,0,209,Mobile,India
+U1020,2024-04-15,Organic Search,Campaign A,Lead,1,1,0,0,0,136,Mobile,India
+U0182,2024-04-15,Google Ads,Campaign A,Lead,1,1,0,0,0,170,Mobile,United Kingdom
+U1153,2024-04-16,Google Ads,Campaign A,Lead,1,1,0,0,0,213,Desktop,India
+U1163,2024-04-16,Organic Search,Campaign A,Lead,1,1,0,0,0,158,Desktop,India
+U0436,2024-04-16,Email,Campaign E,Visitor,1,0,0,0,0,107,Desktop,United Kingdom
+U0089,2024-04-16,Email,Campaign A,Visitor,1,0,0,0,0,135,Desktop,United States
+U1070,2024-04-16,Organic Search,Campaign A,Visitor,1,0,0,0,0,87,Tablet,India
+U0881,2024-04-16,Google Ads,Campaign A,Visitor,1,0,0,0,0,152,Mobile,United States
+U0860,2024-04-17,LinkedIn,Campaign C,Qualified Lead,1,1,1,0,0,200,Mobile,United States
+U0848,2024-04-17,Google Ads,Campaign A,Visitor,1,0,0,0,0,167,Desktop,Australia
+U0219,2024-04-17,Organic Search,Campaign B,Visitor,1,0,0,0,0,247,Desktop,India
+U0146,2024-04-17,Email,Campaign E,Visitor,1,0,0,0,0,153,Desktop,United States
+U0364,2024-04-17,Google Ads,Campaign D,Visitor,1,0,0,0,0,202,Tablet,India
+U0130,2024-04-17,Google Ads,Campaign E,Visitor,1,0,0,0,0,205,Desktop,Canada
+U0742,2024-04-18,Organic Search,Campaign B,Visitor,1,0,0,0,0,64,Desktop,India
+U0249,2024-04-18,Organic Search,Campaign A,Visitor,1,0,0,0,0,137,Desktop,India
+U0987,2024-04-18,Organic Search,Campaign D,Visitor,1,0,0,0,0,199,Desktop,Australia
+U0940,2024-04-18,Google Ads,Campaign C,Lead,1,1,0,0,0,132,Desktop,India
+U0315,2024-04-18,Email,Campaign A,Qualified Lead,1,1,1,0,0,139,Mobile,India
+U0273,2024-04-18,Organic Search,Campaign A,Visitor,1,0,0,0,0,96,Mobile,India
+U0973,2024-04-18,Email,Campaign E,Visitor,1,0,0,0,0,291,Desktop,India
+U0729,2024-04-18,Google Ads,Campaign A,Lead,1,1,0,0,0,71,Desktop,India
+U0138,2024-04-18,Google Ads,Campaign D,Visitor,1,0,0,0,0,96,Desktop,India
+U0471,2024-04-18,Email,Campaign C,Qualified Lead,1,1,1,0,0,163,Desktop,India
+U0438,2024-04-18,Organic Search,Campaign C,Visitor,1,0,0,0,0,77,Mobile,India
+U0675,2024-04-19,Google Ads,Campaign A,Visitor,1,0,0,0,0,76,Mobile,India
+U1046,2024-04-19,Organic Search,Campaign A,Visitor,1,0,0,0,0,53,Mobile,India
+U0607,2024-04-19,Email,Campaign C,Visitor,1,0,0,0,0,170,Tablet,Australia
+U0154,2024-04-19,Google Ads,Campaign A,Visitor,1,0,0,0,0,207,Desktop,India
+U0286,2024-04-19,Organic Search,Campaign A,Qualified Lead,1,1,1,0,0,151,Desktop,United States
+U0725,2024-04-20,Organic Search,Campaign C,Visitor,1,0,0,0,0,224,Tablet,India
+U0427,2024-04-20,Google Ads,Campaign C,Visitor,1,0,0,0,0,231,Mobile,India
+U0405,2024-04-20,Organic Search,Campaign D,Visitor,1,0,0,0,0,52,Desktop,India
+U0933,2024-04-20,Referral,Campaign C,Qualified Lead,1,1,1,0,0,150,Desktop,United States
+U1098,2024-04-20,Google Ads,Campaign A,Visitor,1,0,0,0,0,110,Mobile,India
+U0560,2024-04-20,Organic Search,Campaign A,Visitor,1,0,0,0,0,113,Mobile,Australia
+U0576,2024-04-20,LinkedIn,Campaign C,Visitor,1,0,0,0,0,153,Mobile,United States
+U1192,2024-04-20,Google Ads,Campaign E,Visitor,1,0,0,0,0,218,Desktop,Australia
+U0112,2024-04-20,Organic Search,Campaign C,Visitor,1,0,0,0,0,325,Desktop,Canada
+U0645,2024-04-21,Organic Search,Campaign B,Visitor,1,0,0,0,0,122,Mobile,United Kingdom
+U1042,2024-04-21,Google Ads,Campaign A,Visitor,1,0,0,0,0,153,Desktop,India
+U0722,2024-04-21,Referral,Campaign E,Qualified Lead,1,1,1,0,0,174,Desktop,United States
+U1034,2024-04-21,LinkedIn,Campaign C,Visitor,1,0,0,0,0,105,Mobile,India
+U0833,2024-04-21,Organic Search,Campaign A,Visitor,1,0,0,0,0,52,Mobile,India
+U0697,2024-04-21,Google Ads,Campaign A,Visitor,1,0,0,0,0,87,Desktop,United States
+U0092,2024-04-22,Email,Campaign B,Visitor,1,0,0,0,0,235,Desktop,Canada
+U0464,2024-04-22,Google Ads,Campaign D,Visitor,1,0,0,0,0,156,Desktop,Australia
+U0441,2024-04-22,Google Ads,Campaign C,Visitor,1,0,0,0,0,200,Desktop,India
+U0433,2024-04-22,Organic Search,Campaign E,Visitor,1,0,0,0,0,111,Mobile,India
+U0064,2024-04-22,Google Ads,Campaign C,Visitor,1,0,0,0,0,264,Desktop,United Kingdom
+U0021,2024-04-22,Google Ads,Campaign E,Visitor,1,0,0,0,0,155,Desktop,Australia
+U0392,2024-04-22,Email,Campaign B,Visitor,1,0,0,0,0,101,Mobile,Australia
+U0969,2024-04-22,LinkedIn,Campaign D,Qualified Lead,1,1,1,0,0,117,Desktop,India
+U0270,2024-04-22,Email,Campaign D,Visitor,1,0,0,0,0,178,Tablet,Australia
+U0979,2024-04-22,Email,Campaign A,Lead,1,1,0,0,0,78,Desktop,India
+U0347,2024-04-23,Email,Campaign D,Visitor,1,0,0,0,0,112,Mobile,United States
+U0131,2024-04-23,Google Ads,Campaign B,Visitor,1,0,0,0,0,145,Desktop,United States
+U0726,2024-04-23,Organic Search,Campaign C,Visitor,1,0,0,0,0,171,Desktop,United States
+U0904,2024-04-24,Google Ads,Campaign D,Visitor,1,0,0,0,0,134,Mobile,India
+U0511,2024-04-24,LinkedIn,Campaign A,Visitor,1,0,0,0,0,128,Tablet,United States
+U1104,2024-04-24,Google Ads,Campaign A,Visitor,1,0,0,0,0,154,Desktop,Canada
+U0694,2024-04-24,Email,Campaign A,Visitor,1,0,0,0,0,199,Desktop,United Kingdom
+U1082,2024-04-24,Google Ads,Campaign C,Visitor,1,0,0,0,0,181,Desktop,India
+U0082,2024-04-24,Email,Campaign C,Visitor,1,0,0,0,0,101,Mobile,India
+U0239,2024-04-24,Google Ads,Campaign D,Visitor,1,0,0,0,0,94,Mobile,United States
+U0737,2024-04-24,Google Ads,Campaign B,Visitor,1,0,0,0,0,144,Mobile,United States
+U0873,2024-04-24,Email,Campaign C,Qualified Lead,1,1,1,0,0,131,Desktop,India
+U1196,2024-04-25,Google Ads,Campaign A,Visitor,1,0,0,0,0,81,Mobile,India
+U0769,2024-04-25,Organic Search,Campaign E,Qualified Lead,1,1,1,0,0,84,Desktop,India
+U0482,2024-04-25,Google Ads,Campaign D,Visitor,1,0,0,0,0,126,Mobile,India
+U0585,2024-04-25,Organic Search,Campaign C,Visitor,1,0,0,0,0,172,Mobile,India
+U0244,2024-04-26,Email,Campaign A,Visitor,1,0,0,0,0,302,Desktop,United Kingdom
+U0212,2024-04-26,Google Ads,Campaign B,Visitor,1,0,0,0,0,129,Mobile,United States
+U0813,2024-04-26,Organic Search,Campaign B,Visitor,1,0,0,0,0,287,Tablet,India
+U0623,2024-04-26,Email,Campaign A,Visitor,1,0,0,0,0,166,Mobile,United States
+U0002,2024-04-26,Organic Search,Campaign D,Visitor,1,0,0,0,0,173,Desktop,Australia
+U0177,2024-04-26,Email,Campaign C,Visitor,1,0,0,0,0,242,Tablet,India
+U0341,2024-04-26,Email,Campaign B,Lead,1,1,0,0,0,197,Desktop,India
+U0976,2024-04-27,Email,Campaign E,Visitor,1,0,0,0,0,182,Desktop,United States
+U0874,2024-04-27,Google Ads,Campaign C,Visitor,1,0,0,0,0,47,Desktop,India
+U0875,2024-04-27,Email,Campaign B,Visitor,1,0,0,0,0,237,Desktop,United States
+U0597,2024-04-27,Organic Search,Campaign B,Visitor,1,0,0,0,0,154,Mobile,India
+U0801,2024-04-27,Referral,Campaign B,Visitor,1,0,0,0,0,98,Desktop,United Kingdom
+U0215,2024-04-27,Organic Search,Campaign C,Visitor,1,0,0,0,0,186,Desktop,United States
+U0934,2024-04-28,Referral,Campaign C,Visitor,1,0,0,0,0,165,Desktop,United States
+U0253,2024-04-28,Google Ads,Campaign E,Visitor,1,0,0,0,0,138,Mobile,India
+U0800,2024-04-28,Organic Search,Campaign E,Visitor,1,0,0,0,0,143,Mobile,India
+U0484,2024-04-28,Organic Search,Campaign E,Visitor,1,0,0,0,0,99,Mobile,India
+U0614,2024-04-28,Organic Search,Campaign A,Visitor,1,0,0,0,0,104,Desktop,United Kingdom
+U1016,2024-04-28,Email,Campaign C,Visitor,1,0,0,0,0,116,Desktop,India
+U0032,2024-04-28,Google Ads,Campaign C,Visitor,1,0,0,0,0,143,Tablet,India
+U0913,2024-04-28,Organic Search,Campaign E,Visitor,1,0,0,0,0,196,Desktop,India
+U0413,2024-04-28,Email,Campaign E,Visitor,1,0,0,0,0,114,Mobile,India
+U0157,2024-04-29,Organic Search,Campaign A,Visitor,1,0,0,0,0,11,Mobile,Canada
+U0452,2024-04-29,Organic Search,Campaign C,Qualified Lead,1,1,1,0,0,181,Mobile,India
+U0908,2024-04-29,Google Ads,Campaign B,Visitor,1,0,0,0,0,183,Desktop,Canada
+U0477,2024-04-29,Referral,Campaign A,Qualified Lead,1,1,1,0,0,235,Desktop,United States
+U0550,2024-04-29,Google Ads,Campaign A,Lead,1,1,0,0,0,165,Desktop,India
+U0468,2024-04-29,Organic Search,Campaign E,Visitor,1,0,0,0,0,207,Desktop,India
+U1072,2024-04-29,Referral,Campaign B,Lead,1,1,0,0,0,139,Desktop,India
+U0993,2024-04-29,Email,Campaign C,Visitor,1,0,0,0,0,157,Desktop,Australia
+U0988,2024-04-30,Organic Search,Campaign D,Visitor,1,0,0,0,0,154,Desktop,India
+U0086,2024-04-30,Organic Search,Campaign C,Lead,1,1,0,0,0,182,Desktop,India
+U0437,2024-04-30,Google Ads,Campaign A,Visitor,1,0,0,0,0,209,Desktop,India
+U0361,2024-04-30,LinkedIn,Campaign B,Visitor,1,0,0,0,0,149,Mobile,India
+U0390,2024-04-30,LinkedIn,Campaign E,Lead,1,1,0,0,0,219,Desktop,Canada
+U0889,2024-04-30,Email,Campaign E,Lead,1,1,0,0,0,84,Desktop,United States
+U0296,2024-04-30,Email,Campaign E,Visitor,1,0,0,0,0,167,Desktop,India
+U0912,2024-04-30,Email,Campaign B,Visitor,1,0,0,0,0,24,Mobile,Canada
+U0910,2024-04-30,Email,Campaign B,Visitor,1,0,0,0,0,235,Desktop,Canada
+U0684,2024-04-30,Email,Campaign B,Visitor,1,0,0,0,0,84,Tablet,United Kingdom
+U0521,2024-04-30,LinkedIn,Campaign B,Lead,1,1,0,0,0,182,Desktop,India
+U0695,2024-04-30,Referral,Campaign D,Visitor,1,0,0,0,0,64,Mobile,United Kingdom
+U1128,2024-05-01,Google Ads,Campaign B,Visitor,1,0,0,0,0,216,Mobile,India
+U0186,2024-05-01,LinkedIn,Campaign C,Visitor,1,0,0,0,0,194,Mobile,Canada
+U0434,2024-05-02,Organic Search,Campaign C,Visitor,1,0,0,0,0,254,Desktop,United States
+U0795,2024-05-02,Referral,Campaign C,Visitor,1,0,0,0,0,34,Mobile,India
+U0456,2024-05-02,Google Ads,Campaign C,Visitor,1,0,0,0,0,254,Desktop,United Kingdom
+U0941,2024-05-02,Organic Search,Campaign E,Qualified Lead,1,1,1,0,0,64,Tablet,Canada
+U0891,2024-05-02,Email,Campaign E,Lead,1,1,0,0,0,169,Tablet,India
+U0148,2024-05-02,Referral,Campaign B,Visitor,1,0,0,0,0,193,Mobile,India
+U0825,2024-05-02,LinkedIn,Campaign E,Visitor,1,0,0,0,0,146,Desktop,Canada
+U0643,2024-05-02,Organic Search,Campaign C,Visitor,1,0,0,0,0,316,Desktop,United Kingdom
+U0120,2024-05-02,Organic Search,Campaign B,Visitor,1,0,0,0,0,188,Desktop,United States
+U0770,2024-05-02,Organic Search,Campaign A,Visitor,1,0,0,0,0,77,Mobile,Australia
+U0861,2024-05-03,Organic Search,Campaign E,Visitor,1,0,0,0,0,140,Mobile,Canada
+U1134,2024-05-03,LinkedIn,Campaign E,Qualified Lead,1,1,1,0,0,186,Desktop,India
+U0211,2024-05-03,Referral,Campaign D,Lead,1,1,0,0,0,103,Desktop,India
+U0808,2024-05-03,Organic Search,Campaign E,Visitor,1,0,0,0,0,98,Tablet,India
+U1142,2024-05-03,Organic Search,Campaign D,Visitor,1,0,0,0,0,185,Desktop,India
+U0292,2024-05-03,Organic Search,Campaign B,Visitor,1,0,0,0,0,106,Mobile,Australia
+U0538,2024-05-04,Organic Search,Campaign C,Visitor,1,0,0,0,0,99,Mobile,United States
+U0265,2024-05-04,Organic Search,Campaign E,Visitor,1,0,0,0,0,158,Desktop,India
+U0914,2024-05-04,Email,Campaign B,Visitor,1,0,0,0,0,152,Desktop,United States
+U0705,2024-05-04,Referral,Campaign B,Visitor,1,0,0,0,0,190,Desktop,Australia
+U0958,2024-05-04,LinkedIn,Campaign D,Visitor,1,0,0,0,0,57,Mobile,United States
+U0884,2024-05-04,Organic Search,Campaign E,Lead,1,1,0,0,0,243,Desktop,Canada
+U0960,2024-05-05,LinkedIn,Campaign E,Lead,1,1,0,0,0,101,Mobile,United States
+U0922,2024-05-05,LinkedIn,Campaign E,Lead,1,1,0,0,0,216,Desktop,India
+U0176,2024-05-05,Organic Search,Campaign C,Lead,1,1,0,0,0,106,Desktop,India
+U0703,2024-05-05,LinkedIn,Campaign D,Visitor,1,0,0,0,0,157,Desktop,Australia
+U0414,2024-05-05,LinkedIn,Campaign A,Visitor,1,0,0,0,0,187,Desktop,Australia
+U0063,2024-05-05,Google Ads,Campaign A,Visitor,1,0,0,0,0,208,Desktop,United States
+U0402,2024-05-05,LinkedIn,Campaign E,Visitor,1,0,0,0,0,126,Desktop,India
+U1150,2024-05-05,LinkedIn,Campaign C,Visitor,1,0,0,0,0,170,Mobile,India
+U0238,2024-05-05,Referral,Campaign A,Customer,1,1,1,1,149,150,Mobile,Australia
+U0319,2024-05-06,Google Ads,Campaign C,Visitor,1,0,0,0,0,194,Desktop,India
+U0734,2024-05-06,Google Ads,Campaign E,Visitor,1,0,0,0,0,220,Desktop,United States
+U0653,2024-05-06,Email,Campaign A,Visitor,1,0,0,0,0,258,Desktop,India
+U0308,2024-05-06,Organic Search,Campaign C,Visitor,1,0,0,0,0,229,Mobile,India
+U0696,2024-05-06,Google Ads,Campaign C,Visitor,1,0,0,0,0,200,Desktop,India
+U0184,2024-05-06,Google Ads,Campaign E,Visitor,1,0,0,0,0,210,Desktop,United Kingdom
+U1193,2024-05-07,Organic Search,Campaign C,Visitor,1,0,0,0,0,119,Mobile,United States
+U0133,2024-05-07,Google Ads,Campaign C,Customer,1,1,1,1,299,236,Desktop,United States
+U0350,2024-05-07,Organic Search,Campaign E,Visitor,1,0,0,0,0,55,Mobile,India
+U1110,2024-05-07,Organic Search,Campaign C,Visitor,1,0,0,0,0,91,Mobile,India
+U0417,2024-05-07,Organic Search,Campaign A,Lead,1,1,0,0,0,198,Desktop,India
+U1087,2024-05-07,Google Ads,Campaign E,Lead,1,1,0,0,0,197,Desktop,Canada
+U1148,2024-05-07,Google Ads,Campaign A,Visitor,1,0,0,0,0,142,Mobile,United Kingdom
+U0050,2024-05-07,Organic Search,Campaign E,Lead,1,1,0,0,0,185,Mobile,United States
+U0261,2024-05-07,Email,Campaign A,Qualified Lead,1,1,1,0,0,209,Desktop,United Kingdom
+U0236,2024-05-07,Email,Campaign B,Lead,1,1,0,0,0,181,Desktop,India
+U0917,2024-05-07,Organic Search,Campaign B,Visitor,1,0,0,0,0,208,Desktop,United States
+U0810,2024-05-07,Google Ads,Campaign D,Visitor,1,0,0,0,0,117,Mobile,India
+U0022,2024-05-08,Google Ads,Campaign A,Visitor,1,0,0,0,0,175,Desktop,Australia
+U0139,2024-05-08,Email,Campaign D,Visitor,1,0,0,0,0,207,Desktop,India
+U0018,2024-05-08,Google Ads,Campaign C,Lead,1,1,0,0,0,115,Mobile,Canada
+U0465,2024-05-08,Email,Campaign E,Lead,1,1,0,0,0,237,Desktop,India
+U0128,2024-05-08,Organic Search,Campaign B,Visitor,1,0,0,0,0,227,Desktop,India
+U0682,2024-05-08,Google Ads,Campaign C,Visitor,1,0,0,0,0,23,Mobile,India
+U0921,2024-05-09,LinkedIn,Campaign E,Visitor,1,0,0,0,0,171,Desktop,India
+U0291,2024-05-09,LinkedIn,Campaign E,Visitor,1,0,0,0,0,104,Mobile,India
+U0223,2024-05-09,Organic Search,Campaign A,Visitor,1,0,0,0,0,227,Mobile,India
+U0088,2024-05-09,Organic Search,Campaign A,Visitor,1,0,0,0,0,162,Desktop,United Kingdom
+U0246,2024-05-09,Email,Campaign B,Visitor,1,0,0,0,0,94,Mobile,India
+U0818,2024-05-10,Google Ads,Campaign E,Visitor,1,0,0,0,0,157,Mobile,India
+U0005,2024-05-10,Organic Search,Campaign D,Visitor,1,0,0,0,0,185,Desktop,India
+U1035,2024-05-10,Google Ads,Campaign A,Visitor,1,0,0,0,0,81,Mobile,India
+U0892,2024-05-10,Google Ads,Campaign D,Visitor,1,0,0,0,0,119,Tablet,United States
+U0297,2024-05-10,Organic Search,Campaign C,Visitor,1,0,0,0,0,193,Desktop,India
+U0175,2024-05-10,Organic Search,Campaign B,Lead,1,1,0,0,0,126,Mobile,Australia
+U1113,2024-05-10,Google Ads,Campaign E,Visitor,1,0,0,0,0,129,Desktop,Australia
+U0337,2024-05-10,LinkedIn,Campaign B,Visitor,1,0,0,0,0,110,Desktop,India
+U0536,2024-05-11,LinkedIn,Campaign A,Visitor,1,0,0,0,0,97,Mobile,United States
+U0466,2024-05-11,Email,Campaign E,Visitor,1,0,0,0,0,162,Mobile,United Kingdom
+U1156,2024-05-11,Organic Search,Campaign C,Qualified Lead,1,1,1,0,0,107,Mobile,United States
+U0083,2024-05-11,Google Ads,Campaign B,Visitor,1,0,0,0,0,80,Mobile,India
+U0723,2024-05-11,Organic Search,Campaign C,Lead,1,1,0,0,0,238,Desktop,India
+U0931,2024-05-11,Organic Search,Campaign D,Visitor,1,0,0,0,0,118,Desktop,Canada
+U0678,2024-05-11,Referral,Campaign D,Qualified Lead,1,1,1,0,0,53,Mobile,Canada
+U0501,2024-05-11,Google Ads,Campaign E,Visitor,1,0,0,0,0,99,Mobile,United States
+U0644,2024-05-12,Referral,Campaign E,Visitor,1,0,0,0,0,149,Tablet,India
+U0085,2024-05-12,Email,Campaign B,Visitor,1,0,0,0,0,174,Desktop,India
+U0781,2024-05-12,Referral,Campaign D,Visitor,1,0,0,0,0,238,Desktop,United States
+U0496,2024-05-13,Email,Campaign C,Lead,1,1,0,0,0,163,Desktop,United States
+U0134,2024-05-13,Organic Search,Campaign B,Visitor,1,0,0,0,0,160,Mobile,India
+U0197,2024-05-13,Google Ads,Campaign A,Qualified Lead,1,1,1,0,0,220,Desktop,India
+U0017,2024-05-13,Email,Campaign B,Visitor,1,0,0,0,0,137,Desktop,Canada
+U0111,2024-05-13,LinkedIn,Campaign C,Visitor,1,0,0,0,0,144,Tablet,India
+U1009,2024-05-13,Google Ads,Campaign C,Visitor,1,0,0,0,0,177,Desktop,Australia
+U0753,2024-05-13,Organic Search,Campaign D,Visitor,1,0,0,0,0,167,Desktop,India
+U0444,2024-05-13,Organic Search,Campaign B,Visitor,1,0,0,0,0,154,Desktop,India
+U0990,2024-05-13,LinkedIn,Campaign C,Visitor,1,0,0,0,0,280,Mobile,India
+U0400,2024-05-14,Google Ads,Campaign A,Qualified Lead,1,1,1,0,0,39,Desktop,Canada
+U1096,2024-05-14,Google Ads,Campaign B,Lead,1,1,0,0,0,183,Mobile,India
+U0345,2024-05-14,Referral,Campaign B,Visitor,1,0,0,0,0,244,Desktop,Canada
+U0375,2024-05-14,Organic Search,Campaign D,Visitor,1,0,0,0,0,94,Desktop,Canada
+U0955,2024-05-15,Organic Search,Campaign B,Visitor,1,0,0,0,0,203,Desktop,India
+U1167,2024-05-15,LinkedIn,Campaign B,Visitor,1,0,0,0,0,254,Desktop,Canada
+U0888,2024-05-15,Organic Search,Campaign C,Visitor,1,0,0,0,0,167,Desktop,United Kingdom
+U0885,2024-05-15,LinkedIn,Campaign C,Visitor,1,0,0,0,0,186,Tablet,India
+U0508,2024-05-15,Google Ads,Campaign A,Visitor,1,0,0,0,0,169,Desktop,United Kingdom
+U0019,2024-05-16,Email,Campaign D,Visitor,1,0,0,0,0,153,Desktop,India
+U0850,2024-05-16,Referral,Campaign C,Customer,1,1,1,1,249,153,Desktop,India
+U0580,2024-05-16,Google Ads,Campaign A,Visitor,1,0,0,0,0,327,Desktop,United States
+U0293,2024-05-16,Organic Search,Campaign C,Visitor,1,0,0,0,0,76,Tablet,India
+U0425,2024-05-16,Email,Campaign E,Visitor,1,0,0,0,0,211,Desktop,Canada
+U0216,2024-05-16,Organic Search,Campaign D,Visitor,1,0,0,0,0,209,Desktop,India
+U0220,2024-05-17,Google Ads,Campaign D,Visitor,1,0,0,0,0,269,Desktop,India
+U0817,2024-05-17,Organic Search,Campaign B,Visitor,1,0,0,0,0,190,Desktop,India
+U0463,2024-05-17,Email,Campaign A,Visitor,1,0,0,0,0,243,Desktop,United States
+U0379,2024-05-17,LinkedIn,Campaign B,Visitor,1,0,0,0,0,196,Tablet,United States
+U1122,2024-05-17,Google Ads,Campaign C,Visitor,1,0,0,0,0,128,Mobile,United Kingdom
+U0952,2024-05-17,Google Ads,Campaign E,Visitor,1,0,0,0,0,137,Desktop,Canada
+U0509,2024-05-18,Email,Campaign D,Visitor,1,0,0,0,0,191,Desktop,United States
+U0098,2024-05-18,Referral,Campaign B,Visitor,1,0,0,0,0,178,Mobile,India
+U0857,2024-05-18,Organic Search,Campaign A,Lead,1,1,0,0,0,79,Tablet,India
+U1012,2024-05-18,LinkedIn,Campaign A,Visitor,1,0,0,0,0,71,Tablet,India
+U0365,2024-05-19,Referral,Campaign A,Lead,1,1,0,0,0,175,Desktop,India
+U0129,2024-05-19,Organic Search,Campaign B,Visitor,1,0,0,0,0,114,Mobile,India
+U0227,2024-05-19,Referral,Campaign C,Lead,1,1,0,0,0,227,Desktop,India
+U0761,2024-05-19,Google Ads,Campaign E,Visitor,1,0,0,0,0,147,Mobile,United Kingdom
+U0666,2024-05-19,Organic Search,Campaign D,Visitor,1,0,0,0,0,163,Mobile,India
+U1195,2024-05-19,Organic Search,Campaign E,Visitor,1,0,0,0,0,126,Tablet,India
+U0604,2024-05-19,LinkedIn,Campaign C,Visitor,1,0,0,0,0,224,Desktop,India
+U1021,2024-05-20,Email,Campaign A,Visitor,1,0,0,0,0,181,Desktop,India
+U0529,2024-05-20,Google Ads,Campaign C,Visitor,1,0,0,0,0,149,Desktop,Canada
+U0900,2024-05-20,Organic Search,Campaign B,Visitor,1,0,0,0,0,258,Desktop,United Kingdom
+U0685,2024-05-21,Organic Search,Campaign B,Visitor,1,0,0,0,0,219,Tablet,United States
+U0925,2024-05-21,LinkedIn,Campaign B,Visitor,1,0,0,0,0,132,Desktop,India
+U0014,2024-05-21,Email,Campaign C,Qualified Lead,1,1,1,0,0,223,Desktop,India
+U0746,2024-05-21,LinkedIn,Campaign E,Visitor,1,0,0,0,0,81,Tablet,India
+U0040,2024-05-21,Referral,Campaign B,Visitor,1,0,0,0,0,207,Desktop,India
+U0844,2024-05-21,Email,Campaign A,Visitor,1,0,0,0,0,132,Desktop,Australia
+U0843,2024-05-21,Organic Search,Campaign A,Visitor,1,0,0,0,0,101,Mobile,India
+U0837,2024-05-21,Email,Campaign C,Lead,1,1,0,0,0,103,Mobile,India
+U0629,2024-05-22,Google Ads,Campaign E,Visitor,1,0,0,0,0,249,Desktop,United States
+U0533,2024-05-22,Organic Search,Campaign E,Visitor,1,0,0,0,0,174,Mobile,India
+U0691,2024-05-22,Email,Campaign A,Qualified Lead,1,1,1,0,0,70,Mobile,United States
+U0502,2024-05-22,Google Ads,Campaign B,Visitor,1,0,0,0,0,205,Desktop,Australia
+U0100,2024-05-22,Email,Campaign C,Visitor,1,0,0,0,0,117,Desktop,Australia
+U1002,2024-05-22,Referral,Campaign E,Visitor,1,0,0,0,0,149,Desktop,United States
+U0264,2024-05-23,Google Ads,Campaign B,Visitor,1,0,0,0,0,178,Mobile,Australia
+U0944,2024-05-23,Organic Search,Campaign C,Visitor,1,0,0,0,0,177,Tablet,India
+U0774,2024-05-23,Google Ads,Campaign C,Visitor,1,0,0,0,0,195,Mobile,Canada
+U0950,2024-05-23,Google Ads,Campaign B,Visitor,1,0,0,0,0,130,Desktop,United Kingdom
+U0637,2024-05-23,Email,Campaign A,Visitor,1,0,0,0,0,194,Desktop,India
+U0121,2024-05-23,Email,Campaign A,Visitor,1,0,0,0,0,10,Mobile,India
+U1054,2024-05-23,Google Ads,Campaign E,Visitor,1,0,0,0,0,103,Tablet,India
+U0024,2024-05-23,Organic Search,Campaign B,Visitor,1,0,0,0,0,178,Desktop,India
+U0126,2024-05-23,LinkedIn,Campaign D,Visitor,1,0,0,0,0,183,Desktop,India
+U0426,2024-05-24,Email,Campaign D,Lead,1,1,0,0,0,123,Desktop,Canada
+U0302,2024-05-24,Organic Search,Campaign E,Visitor,1,0,0,0,0,106,Mobile,India
+U0135,2024-05-24,LinkedIn,Campaign C,Lead,1,1,0,0,0,208,Desktop,India
+U0961,2024-05-24,Referral,Campaign A,Visitor,1,0,0,0,0,98,Mobile,Australia
+U0728,2024-05-24,Email,Campaign E,Qualified Lead,1,1,1,0,0,231,Desktop,India
+U0353,2024-05-24,Email,Campaign E,Visitor,1,0,0,0,0,126,Mobile,India
+U0752,2024-05-24,Organic Search,Campaign C,Visitor,1,0,0,0,0,199,Desktop,India
+U0504,2024-05-24,Organic Search,Campaign E,Visitor,1,0,0,0,0,168,Desktop,United Kingdom
+U1086,2024-05-24,Email,Campaign C,Lead,1,1,0,0,0,128,Desktop,United Kingdom
+U0271,2024-05-24,Organic Search,Campaign C,Visitor,1,0,0,0,0,196,Desktop,United States
+U0745,2024-05-25,Google Ads,Campaign B,Visitor,1,0,0,0,0,149,Mobile,United Kingdom
+U0677,2024-05-25,Referral,Campaign C,Visitor,1,0,0,0,0,119,Desktop,India
+U1050,2024-05-25,Organic Search,Campaign D,Lead,1,1,0,0,0,283,Desktop,Australia
+U0656,2024-05-25,Organic Search,Campaign A,Visitor,1,0,0,0,0,166,Mobile,India
+U0749,2024-05-25,Organic Search,Campaign C,Visitor,1,0,0,0,0,115,Mobile,United Kingdom
+U0835,2024-05-25,Organic Search,Campaign C,Visitor,1,0,0,0,0,207,Desktop,India
+U0218,2024-05-25,Organic Search,Campaign A,Visitor,1,0,0,0,0,248,Desktop,India
+U0657,2024-05-25,Referral,Campaign D,Visitor,1,0,0,0,0,195,Desktop,United States
+U0596,2024-05-25,Email,Campaign E,Visitor,1,0,0,0,0,158,Mobile,India
+U0609,2024-05-25,Organic Search,Campaign A,Visitor,1,0,0,0,0,154,Desktop,India
+U0741,2024-05-25,Google Ads,Campaign D,Visitor,1,0,0,0,0,189,Desktop,Canada
+U0330,2024-05-25,Organic Search,Campaign B,Visitor,1,0,0,0,0,203,Desktop,India
+U0532,2024-05-25,LinkedIn,Campaign E,Visitor,1,0,0,0,0,117,Mobile,India
+U0667,2024-05-25,Google Ads,Campaign A,Visitor,1,0,0,0,0,184,Tablet,India
+U0066,2024-05-25,Google Ads,Campaign B,Visitor,1,0,0,0,0,137,Desktop,Australia
+U0008,2024-05-25,Organic Search,Campaign E,Visitor,1,0,0,0,0,115,Mobile,United States
+U1079,2024-05-26,Google Ads,Campaign E,Visitor,1,0,0,0,0,111,Mobile,Australia
+U0162,2024-05-26,Organic Search,Campaign B,Visitor,1,0,0,0,0,205,Desktop,India
+U0613,2024-05-26,Referral,Campaign B,Visitor,1,0,0,0,0,107,Mobile,Canada
+U0346,2024-05-26,LinkedIn,Campaign B,Visitor,1,0,0,0,0,168,Desktop,Australia
+U0625,2024-05-26,Organic Search,Campaign D,Visitor,1,0,0,0,0,128,Desktop,India
+U0084,2024-05-26,Organic Search,Campaign B,Visitor,1,0,0,0,0,207,Desktop,India
+U0207,2024-05-26,LinkedIn,Campaign C,Visitor,1,0,0,0,0,270,Desktop,India
+U0512,2024-05-26,Google Ads,Campaign B,Visitor,1,0,0,0,0,146,Mobile,United States
+U0662,2024-05-26,LinkedIn,Campaign A,Visitor,1,0,0,0,0,104,Mobile,India
+U0119,2024-05-27,LinkedIn,Campaign A,Visitor,1,0,0,0,0,97,Tablet,India
+U1011,2024-05-27,Google Ads,Campaign D,Visitor,1,0,0,0,0,169,Desktop,India
+U0300,2024-05-27,Google Ads,Campaign E,Visitor,1,0,0,0,0,142,Desktop,United States
+U0570,2024-05-27,Referral,Campaign B,Lead,1,1,0,0,0,228,Desktop,India
+U0517,2024-05-27,Organic Search,Campaign C,Visitor,1,0,0,0,0,82,Mobile,United Kingdom
+U0029,2024-05-27,Referral,Campaign E,Qualified Lead,1,1,1,0,0,151,Mobile,India
+U0180,2024-05-27,LinkedIn,Campaign E,Visitor,1,0,0,0,0,71,Tablet,India
+U0279,2024-05-27,Google Ads,Campaign E,Visitor,1,0,0,0,0,209,Desktop,Canada
+U0242,2024-05-28,Organic Search,Campaign A,Qualified Lead,1,1,1,0,0,122,Desktop,India
+U0686,2024-05-28,Google Ads,Campaign A,Visitor,1,0,0,0,0,235,Desktop,Australia
+U1007,2024-05-28,Google Ads,Campaign D,Visitor,1,0,0,0,0,66,Mobile,United States
+U0852,2024-05-28,Google Ads,Campaign A,Visitor,1,0,0,0,0,121,Mobile,India
+U0274,2024-05-28,Email,Campaign C,Visitor,1,0,0,0,0,57,Desktop,India
+U0956,2024-05-28,Google Ads,Campaign A,Visitor,1,0,0,0,0,154,Mobile,United States
+U0498,2024-05-29,Organic Search,Campaign C,Visitor,1,0,0,0,0,167,Desktop,India
+U0747,2024-05-29,Google Ads,Campaign A,Visitor,1,0,0,0,0,165,Desktop,India
+U0231,2024-05-29,Email,Campaign E,Visitor,1,0,0,0,0,110,Mobile,India
+U0299,2024-05-29,Organic Search,Campaign E,Lead,1,1,0,0,0,117,Mobile,India
+U0118,2024-05-29,Google Ads,Campaign B,Visitor,1,0,0,0,0,95,Desktop,Australia
+U0305,2024-05-29,Organic Search,Campaign B,Visitor,1,0,0,0,0,183,Mobile,United Kingdom
+U0928,2024-05-29,Google Ads,Campaign A,Visitor,1,0,0,0,0,115,Desktop,India
+U1120,2024-05-29,LinkedIn,Campaign B,Visitor,1,0,0,0,0,165,Desktop,India
+U1037,2024-05-30,Email,Campaign E,Visitor,1,0,0,0,0,158,Desktop,India
+U0303,2024-05-30,Google Ads,Campaign C,Visitor,1,0,0,0,0,127,Desktop,India
+U0618,2024-05-30,Email,Campaign E,Visitor,1,0,0,0,0,115,Desktop,India
+U0217,2024-05-31,LinkedIn,Campaign B,Visitor,1,0,0,0,0,118,Mobile,India
+U0276,2024-05-31,Email,Campaign A,Qualified Lead,1,1,1,0,0,196,Desktop,India
+U0806,2024-05-31,Email,Campaign E,Visitor,1,0,0,0,0,173,Mobile,Canada
+U0095,2024-05-31,Google Ads,Campaign C,Lead,1,1,0,0,0,103,Tablet,Canada
+U1151,2024-05-31,Referral,Campaign E,Visitor,1,0,0,0,0,246,Desktop,United Kingdom
+U0700,2024-05-31,LinkedIn,Campaign D,Visitor,1,0,0,0,0,165,Desktop,India
+U0476,2024-06-01,Email,Campaign E,Visitor,1,0,0,0,0,165,Mobile,India
+U0374,2024-06-01,Organic Search,Campaign C,Lead,1,1,0,0,0,109,Desktop,India
+U0301,2024-06-01,Google Ads,Campaign B,Visitor,1,0,0,0,0,260,Desktop,United Kingdom
+U0371,2024-06-01,Organic Search,Campaign B,Lead,1,1,0,0,0,168,Mobile,India
+U0624,2024-06-01,Google Ads,Campaign E,Visitor,1,0,0,0,0,41,Desktop,Canada
+U0994,2024-06-01,Referral,Campaign C,Visitor,1,0,0,0,0,136,Desktop,India
+U0255,2024-06-01,LinkedIn,Campaign C,Visitor,1,0,0,0,0,197,Desktop,India
+U0105,2024-06-01,LinkedIn,Campaign C,Visitor,1,0,0,0,0,193,Desktop,India
+U0071,2024-06-01,LinkedIn,Campaign E,Visitor,1,0,0,0,0,130,Mobile,India
+U0949,2024-06-02,Google Ads,Campaign E,Visitor,1,0,0,0,0,170,Mobile,India
+U0116,2024-06-02,LinkedIn,Campaign C,Visitor,1,0,0,0,0,216,Desktop,Canada
+U0209,2024-06-02,Google Ads,Campaign A,Visitor,1,0,0,0,0,47,Desktop,India
+U1018,2024-06-02,Google Ads,Campaign E,Visitor,1,0,0,0,0,105,Mobile,India
+U1063,2024-06-02,Referral,Campaign C,Visitor,1,0,0,0,0,260,Desktop,India
+U0324,2024-06-03,Organic Search,Campaign C,Visitor,1,0,0,0,0,275,Mobile,Australia
+U0333,2024-06-03,Google Ads,Campaign E,Visitor,1,0,0,0,0,133,Desktop,India
+U0107,2024-06-03,Organic Search,Campaign A,Visitor,1,0,0,0,0,263,Desktop,India
+U0389,2024-06-04,Google Ads,Campaign D,Lead,1,1,0,0,0,205,Desktop,India
+U0415,2024-06-04,LinkedIn,Campaign A,Visitor,1,0,0,0,0,234,Mobile,India
+U0397,2024-06-04,Organic Search,Campaign B,Visitor,1,0,0,0,0,130,Desktop,Canada
+U0010,2024-06-05,Organic Search,Campaign A,Visitor,1,0,0,0,0,158,Tablet,United Kingdom
+U1135,2024-06-05,Organic Search,Campaign C,Visitor,1,0,0,0,0,212,Mobile,India
+U0448,2024-06-05,Email,Campaign C,Visitor,1,0,0,0,0,229,Mobile,United States
+U0070,2024-06-05,Google Ads,Campaign A,Visitor,1,0,0,0,0,103,Tablet,India
+U0453,2024-06-05,Google Ads,Campaign E,Visitor,1,0,0,0,0,124,Mobile,India
+U0469,2024-06-05,Email,Campaign D,Visitor,1,0,0,0,0,212,Desktop,United Kingdom
+U0181,2024-06-06,Google Ads,Campaign A,Visitor,1,0,0,0,0,278,Desktop,India
+U0164,2024-06-06,Referral,Campaign A,Customer,1,1,1,1,149,188,Desktop,United Kingdom
+U0661,2024-06-06,Google Ads,Campaign B,Lead,1,1,0,0,0,205,Desktop,India
+U0826,2024-06-06,Google Ads,Campaign E,Visitor,1,0,0,0,0,212,Desktop,United States
+U0740,2024-06-06,Email,Campaign D,Visitor,1,0,0,0,0,163,Desktop,United States
+U0232,2024-06-06,Organic Search,Campaign A,Visitor,1,0,0,0,0,244,Desktop,United Kingdom
+U0772,2024-06-07,Organic Search,Campaign B,Visitor,1,0,0,0,0,176,Desktop,India
+U0269,2024-06-07,Organic Search,Campaign C,Visitor,1,0,0,0,0,131,Desktop,India
+U1149,2024-06-07,Organic Search,Campaign D,Customer,1,1,1,1,99,125,Tablet,United States
+U0827,2024-06-07,Email,Campaign D,Visitor,1,0,0,0,0,182,Desktop,Australia
+U1179,2024-06-07,Organic Search,Campaign E,Qualified Lead,1,1,1,0,0,263,Desktop,India
+U1164,2024-06-08,Organic Search,Campaign A,Visitor,1,0,0,0,0,93,Mobile,India
+U0445,2024-06-08,Referral,Campaign B,Visitor,1,0,0,0,0,185,Desktop,India
+U0147,2024-06-09,Referral,Campaign D,Visitor,1,0,0,0,0,184,Desktop,India
+U0073,2024-06-09,Email,Campaign C,Visitor,1,0,0,0,0,194,Desktop,India
+U0577,2024-06-09,Organic Search,Campaign A,Visitor,1,0,0,0,0,236,Desktop,United States
+U0329,2024-06-09,Email,Campaign C,Visitor,1,0,0,0,0,171,Desktop,United States
+U1001,2024-06-09,Email,Campaign A,Visitor,1,0,0,0,0,309,Desktop,India
+U0467,2024-06-09,Email,Campaign A,Visitor,1,0,0,0,0,161,Desktop,India
+U0036,2024-06-09,LinkedIn,Campaign A,Visitor,1,0,0,0,0,222,Desktop,Australia
+U0320,2024-06-09,Organic Search,Campaign E,Visitor,1,0,0,0,0,162,Mobile,India
+U1030,2024-06-09,LinkedIn,Campaign D,Visitor,1,0,0,0,0,262,Desktop,India
+U0972,2024-06-09,Google Ads,Campaign A,Visitor,1,0,0,0,0,223,Mobile,India
+U0430,2024-06-09,Organic Search,Campaign A,Visitor,1,0,0,0,0,31,Tablet,Canada
+U0864,2024-06-09,Referral,Campaign C,Visitor,1,0,0,0,0,229,Desktop,India
+U0665,2024-06-10,LinkedIn,Campaign C,Visitor,1,0,0,0,0,130,Desktop,India
+U0117,2024-06-10,Referral,Campaign C,Customer,1,1,1,1,249,205,Desktop,Canada
+U0295,2024-06-10,Google Ads,Campaign B,Lead,1,1,0,0,0,161,Tablet,India
+U0565,2024-06-10,Google Ads,Campaign C,Visitor,1,0,0,0,0,184,Desktop,India
+U0750,2024-06-10,Google Ads,Campaign C,Visitor,1,0,0,0,0,192,Mobile,India
+U1092,2024-06-11,Google Ads,Campaign C,Lead,1,1,0,0,0,210,Desktop,India
+U0156,2024-06-11,Organic Search,Campaign D,Visitor,1,0,0,0,0,314,Desktop,United Kingdom
+U1093,2024-06-11,Email,Campaign C,Visitor,1,0,0,0,0,41,Mobile,United Kingdom
+U0617,2024-06-11,LinkedIn,Campaign A,Visitor,1,0,0,0,0,255,Desktop,Australia
+U0233,2024-06-11,Google Ads,Campaign D,Lead,1,1,0,0,0,239,Desktop,Australia
+U0275,2024-06-11,Email,Campaign D,Visitor,1,0,0,0,0,80,Mobile,India
+U0234,2024-06-12,Organic Search,Campaign A,Visitor,1,0,0,0,0,161,Mobile,Canada
+U0608,2024-06-12,LinkedIn,Campaign E,Qualified Lead,1,1,1,0,0,175,Mobile,Australia
+U1066,2024-06-12,Google Ads,Campaign D,Visitor,1,0,0,0,0,121,Desktop,India
+U0025,2024-06-12,Google Ads,Campaign C,Visitor,1,0,0,0,0,209,Desktop,United States
+U0322,2024-06-12,LinkedIn,Campaign A,Qualified Lead,1,1,1,0,0,113,Desktop,United Kingdom
+U0213,2024-06-12,Organic Search,Campaign C,Visitor,1,0,0,0,0,76,Tablet,Canada
+U0401,2024-06-12,Organic Search,Campaign E,Visitor,1,0,0,0,0,245,Desktop,India
+U0555,2024-06-12,Google Ads,Campaign A,Visitor,1,0,0,0,0,110,Mobile,Canada
+U1172,2024-06-12,Organic Search,Campaign E,Visitor,1,0,0,0,0,44,Desktop,India
+U0194,2024-06-12,Referral,Campaign C,Customer,1,1,1,1,299,174,Desktop,India
+U1073,2024-06-12,Google Ads,Campaign D,Visitor,1,0,0,0,0,225,Desktop,India
+U0398,2024-06-12,Organic Search,Campaign E,Visitor,1,0,0,0,0,130,Mobile,India
+U0663,2024-06-13,Google Ads,Campaign C,Qualified Lead,1,1,1,0,0,91,Mobile,India
+U0443,2024-06-13,LinkedIn,Campaign D,Visitor,1,0,0,0,0,267,Desktop,India
+U1019,2024-06-13,Google Ads,Campaign D,Visitor,1,0,0,0,0,126,Desktop,Canada
+U0103,2024-06-13,Organic Search,Campaign D,Visitor,1,0,0,0,0,165,Desktop,India
+U1137,2024-06-13,Referral,Campaign D,Visitor,1,0,0,0,0,197,Desktop,India
+U1088,2024-06-13,Email,Campaign C,Customer,1,1,1,1,99,133,Desktop,India
+U0871,2024-06-13,LinkedIn,Campaign B,Visitor,1,0,0,0,0,201,Desktop,United Kingdom
+U1003,2024-06-13,Google Ads,Campaign D,Visitor,1,0,0,0,0,154,Mobile,India
+U0599,2024-06-14,Google Ads,Campaign C,Visitor,1,0,0,0,0,197,Desktop,Canada
+U0480,2024-06-14,Email,Campaign C,Visitor,1,0,0,0,0,207,Desktop,India
+U0122,2024-06-14,Organic Search,Campaign A,Visitor,1,0,0,0,0,240,Desktop,India
+U0589,2024-06-14,Email,Campaign C,Lead,1,1,0,0,0,106,Mobile,India
+U0061,2024-06-14,Referral,Campaign B,Lead,1,1,0,0,0,143,Desktop,United Kingdom
+U0528,2024-06-14,Referral,Campaign E,Visitor,1,0,0,0,0,154,Desktop,India
+U0563,2024-06-14,Google Ads,Campaign A,Visitor,1,0,0,0,0,243,Desktop,Australia
+U0732,2024-06-14,Email,Campaign B,Visitor,1,0,0,0,0,119,Desktop,India
+U0659,2024-06-14,Referral,Campaign E,Qualified Lead,1,1,1,0,0,163,Desktop,United States
+U0446,2024-06-15,Google Ads,Campaign C,Visitor,1,0,0,0,0,96,Desktop,India
+U0059,2024-06-15,Referral,Campaign A,Visitor,1,0,0,0,0,183,Mobile,United States
+U1103,2024-06-15,Email,Campaign C,Visitor,1,0,0,0,0,175,Desktop,India
+U0318,2024-06-15,Email,Campaign A,Visitor,1,0,0,0,0,149,Mobile,India
+U0323,2024-06-15,LinkedIn,Campaign D,Customer,1,1,1,1,149,138,Mobile,Canada
+U0651,2024-06-15,LinkedIn,Campaign C,Qualified Lead,1,1,1,0,0,122,Tablet,India
+U0539,2024-06-15,Organic Search,Campaign E,Visitor,1,0,0,0,0,246,Desktop,Canada
+U0311,2024-06-16,LinkedIn,Campaign C,Visitor,1,0,0,0,0,127,Mobile,United States
+U0287,2024-06-16,Referral,Campaign E,Visitor,1,0,0,0,0,228,Desktop,India
+U1160,2024-06-16,Email,Campaign E,Visitor,1,0,0,0,0,165,Tablet,India
+U0985,2024-06-16,Email,Campaign E,Lead,1,1,0,0,0,170,Desktop,India
+U0724,2024-06-16,LinkedIn,Campaign C,Visitor,1,0,0,0,0,204,Mobile,India
+U1053,2024-06-17,Google Ads,Campaign B,Visitor,1,0,0,0,0,101,Desktop,Canada
+U0384,2024-06-17,Google Ads,Campaign E,Visitor,1,0,0,0,0,167,Tablet,United Kingdom
+U0348,2024-06-17,Google Ads,Campaign B,Visitor,1,0,0,0,0,93,Tablet,India
+U0342,2024-06-17,Organic Search,Campaign E,Visitor,1,0,0,0,0,269,Desktop,India
+U0325,2024-06-17,Email,Campaign B,Visitor,1,0,0,0,0,72,Desktop,United States
+U0235,2024-06-17,Organic Search,Campaign D,Lead,1,1,0,0,0,93,Desktop,India
+U0779,2024-06-17,Organic Search,Campaign A,Visitor,1,0,0,0,0,150,Desktop,United States
+U0394,2024-06-17,Referral,Campaign C,Visitor,1,0,0,0,0,181,Desktop,United States
+U0630,2024-06-18,Organic Search,Campaign B,Visitor,1,0,0,0,0,243,Desktop,United States
+U0334,2024-06-18,Referral,Campaign A,Visitor,1,0,0,0,0,110,Tablet,India
+U0428,2024-06-18,Organic Search,Campaign B,Lead,1,1,0,0,0,210,Mobile,United Kingdom
+U0954,2024-06-18,Organic Search,Campaign C,Visitor,1,0,0,0,0,178,Desktop,United States
+U0937,2024-06-18,Google Ads,Campaign B,Visitor,1,0,0,0,0,218,Mobile,India
+U0672,2024-06-18,Email,Campaign E,Visitor,1,0,0,0,0,117,Mobile,United States
+U0582,2024-06-18,Google Ads,Campaign E,Visitor,1,0,0,0,0,225,Desktop,India
+U0851,2024-06-19,Referral,Campaign D,Visitor,1,0,0,0,0,102,Desktop,Australia
+U0051,2024-06-19,Referral,Campaign C,Qualified Lead,1,1,1,0,0,150,Tablet,Canada
+U1130,2024-06-19,Organic Search,Campaign C,Visitor,1,0,0,0,0,132,Desktop,India
+U1031,2024-06-19,Google Ads,Campaign E,Visitor,1,0,0,0,0,129,Desktop,United States
+U0505,2024-06-19,Google Ads,Campaign B,Visitor,1,0,0,0,0,222,Desktop,India
+U0664,2024-06-19,Google Ads,Campaign E,Visitor,1,0,0,0,0,10,Tablet,United States
+U0202,2024-06-19,Organic Search,Campaign C,Visitor,1,0,0,0,0,84,Mobile,Canada
+U0591,2024-06-19,Organic Search,Campaign B,Visitor,1,0,0,0,0,132,Desktop,India
+U0451,2024-06-19,Google Ads,Campaign C,Lead,1,1,0,0,0,119,Desktop,United States
+U0805,2024-06-19,LinkedIn,Campaign D,Lead,1,1,0,0,0,86,Desktop,India
+U0383,2024-06-20,Referral,Campaign D,Visitor,1,0,0,0,0,49,Desktop,Australia
+U1089,2024-06-20,LinkedIn,Campaign B,Visitor,1,0,0,0,0,255,Desktop,India
+U0412,2024-06-20,Google Ads,Campaign E,Visitor,1,0,0,0,0,147,Mobile,United Kingdom
+U0854,2024-06-20,Google Ads,Campaign A,Visitor,1,0,0,0,0,87,Desktop,India
+U1159,2024-06-20,Organic Search,Campaign B,Lead,1,1,0,0,0,140,Desktop,Australia
+U0013,2024-06-20,Organic Search,Campaign E,Visitor,1,0,0,0,0,233,Desktop,India
+U1101,2024-06-20,Organic Search,Campaign E,Lead,1,1,0,0,0,188,Desktop,Australia
+U0491,2024-06-20,Google Ads,Campaign C,Lead,1,1,0,0,0,230,Desktop,India
+U0602,2024-06-21,Organic Search,Campaign E,Visitor,1,0,0,0,0,64,Mobile,India
+U0248,2024-06-21,Google Ads,Campaign D,Qualified Lead,1,1,1,0,0,165,Desktop,United States
+U1169,2024-06-21,Referral,Campaign B,Visitor,1,0,0,0,0,112,Mobile,Australia
+U0065,2024-06-21,Google Ads,Campaign E,Visitor,1,0,0,0,0,185,Desktop,Australia
+U0352,2024-06-21,Organic Search,Campaign A,Visitor,1,0,0,0,0,163,Desktop,Canada
+U0546,2024-06-21,LinkedIn,Campaign B,Lead,1,1,0,0,0,127,Desktop,India
+U0479,2024-06-22,Google Ads,Campaign A,Visitor,1,0,0,0,0,181,Mobile,United States
+U0208,2024-06-22,Email,Campaign C,Visitor,1,0,0,0,0,190,Tablet,Canada
+U0552,2024-06-23,Email,Campaign A,Visitor,1,0,0,0,0,159,Desktop,United Kingdom
+U0168,2024-06-23,Referral,Campaign D,Qualified Lead,1,1,1,0,0,96,Desktop,United Kingdom
+U0196,2024-06-23,Organic Search,Campaign C,Visitor,1,0,0,0,0,51,Mobile,United Kingdom
+U0408,2024-06-23,Email,Campaign C,Visitor,1,0,0,0,0,222,Desktop,India
+U0658,2024-06-23,LinkedIn,Campaign B,Visitor,1,0,0,0,0,104,Mobile,India
+U0306,2024-06-23,Email,Campaign B,Qualified Lead,1,1,1,0,0,151,Desktop,India
+U0007,2024-06-23,Google Ads,Campaign C,Visitor,1,0,0,0,0,104,Desktop,United Kingdom
+U0859,2024-06-23,Google Ads,Campaign E,Qualified Lead,1,1,1,0,0,154,Desktop,India
+U0611,2024-06-24,Google Ads,Campaign C,Visitor,1,0,0,0,0,110,Desktop,India
+U0566,2024-06-24,Google Ads,Campaign D,Qualified Lead,1,1,1,0,0,163,Desktop,United States
+U0483,2024-06-24,LinkedIn,Campaign E,Visitor,1,0,0,0,0,101,Mobile,India
+U0821,2024-06-24,Google Ads,Campaign C,Qualified Lead,1,1,1,0,0,156,Tablet,United Kingdom
+U0534,2024-06-24,Google Ads,Campaign B,Visitor,1,0,0,0,0,67,Desktop,Canada
+U0865,2024-06-24,Email,Campaign E,Visitor,1,0,0,0,0,103,Desktop,India
+U0151,2024-06-24,Google Ads,Campaign E,Visitor,1,0,0,0,0,121,Desktop,India
+U0640,2024-06-24,LinkedIn,Campaign D,Visitor,1,0,0,0,0,76,Mobile,United Kingdom
+U0896,2024-06-24,Organic Search,Campaign A,Visitor,1,0,0,0,0,102,Desktop,India
+U1023,2024-06-24,Organic Search,Campaign C,Lead,1,1,0,0,0,119,Desktop,India
+U0072,2024-06-25,LinkedIn,Campaign D,Visitor,1,0,0,0,0,164,Desktop,Canada
+U0362,2024-06-25,LinkedIn,Campaign E,Lead,1,1,0,0,0,145,Mobile,India
+U0054,2024-06-25,Organic Search,Campaign A,Visitor,1,0,0,0,0,140,Desktop,United States
+U0744,2024-06-25,Email,Campaign E,Visitor,1,0,0,0,0,109,Mobile,United Kingdom
+U0513,2024-06-25,Google Ads,Campaign E,Visitor,1,0,0,0,0,228,Desktop,United Kingdom
+U0419,2024-06-25,LinkedIn,Campaign C,Visitor,1,0,0,0,0,83,Desktop,India
+U1008,2024-06-25,Referral,Campaign E,Visitor,1,0,0,0,0,208,Desktop,India
+U1051,2024-06-25,Google Ads,Campaign E,Visitor,1,0,0,0,0,125,Desktop,India
+U0773,2024-06-25,Referral,Campaign D,Qualified Lead,1,1,1,0,0,76,Mobile,United Kingdom
+U1129,2024-06-26,Organic Search,Campaign A,Visitor,1,0,0,0,0,166,Tablet,United Kingdom
+U0332,2024-06-26,Email,Campaign A,Visitor,1,0,0,0,0,187,Desktop,Australia
+U0832,2024-06-26,Organic Search,Campaign E,Lead,1,1,0,0,0,187,Desktop,India
+U0252,2024-06-26,Google Ads,Campaign B,Visitor,1,0,0,0,0,193,Desktop,India
+U1152,2024-06-26,LinkedIn,Campaign B,Visitor,1,0,0,0,0,206,Desktop,India
+U0101,2024-06-26,Google Ads,Campaign D,Visitor,1,0,0,0,0,139,Tablet,India
+U0721,2024-06-26,Organic Search,Campaign B,Visitor,1,0,0,0,0,110,Desktop,India
+U1041,2024-06-27,Referral,Campaign E,Visitor,1,0,0,0,0,175,Mobile,United Kingdom
+U1069,2024-06-27,Email,Campaign E,Visitor,1,0,0,0,0,171,Desktop,United Kingdom
+U0454,2024-06-27,Google Ads,Campaign B,Lead,1,1,0,0,0,141,Desktop,India
+U0991,2024-06-27,Organic Search,Campaign A,Visitor,1,0,0,0,0,86,Mobile,India
+U0344,2024-06-27,Referral,Campaign C,Visitor,1,0,0,0,0,140,Desktop,United States
+U0890,2024-06-27,Google Ads,Campaign A,Visitor,1,0,0,0,0,147,Tablet,United States
+U0256,2024-06-27,Referral,Campaign D,Visitor,1,0,0,0,0,170,Desktop,United Kingdom
+U0339,2024-06-27,Organic Search,Campaign D,Visitor,1,0,0,0,0,169,Desktop,India
+U1059,2024-06-28,Email,Campaign A,Visitor,1,0,0,0,0,212,Desktop,India
+U0020,2024-06-28,LinkedIn,Campaign E,Visitor,1,0,0,0,0,103,Tablet,India
+U1049,2024-06-28,Organic Search,Campaign B,Visitor,1,0,0,0,0,129,Mobile,United States
+U0702,2024-06-28,LinkedIn,Campaign E,Visitor,1,0,0,0,0,214,Desktop,United Kingdom
+U0957,2024-06-28,LinkedIn,Campaign E,Visitor,1,0,0,0,0,152,Mobile,India
+U0259,2024-06-28,Organic Search,Campaign B,Visitor,1,0,0,0,0,196,Desktop,Canada
+U1038,2024-06-28,Email,Campaign E,Lead,1,1,0,0,0,206,Desktop,United Kingdom
+U1026,2024-06-28,Google Ads,Campaign A,Visitor,1,0,0,0,0,252,Desktop,United States
+U0250,2024-06-28,Organic Search,Campaign D,Lead,1,1,0,0,0,55,Desktop,India
+U0989,2024-06-28,Organic Search,Campaign B,Visitor,1,0,0,0,0,194,Desktop,Canada
+U0245,2024-06-28,Organic Search,Campaign C,Visitor,1,0,0,0,0,151,Tablet,India
+U1197,2024-06-29,Email,Campaign C,Visitor,1,0,0,0,0,149,Desktop,United Kingdom
+U0393,2024-06-29,LinkedIn,Campaign D,Customer,1,1,1,1,299,96,Desktop,India
+U1183,2024-06-29,Organic Search,Campaign E,Visitor,1,0,0,0,0,70,Desktop,India
+U0711,2024-06-29,LinkedIn,Campaign E,Visitor,1,0,0,0,0,91,Desktop,United States
+U0717,2024-06-29,LinkedIn,Campaign D,Visitor,1,0,0,0,0,167,Mobile,Australia
+U0792,2024-06-29,Google Ads,Campaign A,Customer,1,1,1,1,99,209,Desktop,India
+U0399,2024-06-29,Google Ads,Campaign C,Lead,1,1,0,0,0,217,Desktop,India
+U0327,2024-06-29,Organic Search,Campaign C,Visitor,1,0,0,0,0,300,Desktop,India
+U1015,2024-06-29,Google Ads,Campaign E,Visitor,1,0,0,0,0,136,Mobile,Australia
+U0561,2024-06-29,Organic Search,Campaign B,Visitor,1,0,0,0,0,184,Mobile,India
+U1175,2024-06-30,Referral,Campaign D,Visitor,1,0,0,0,0,118,Mobile,United Kingdom
+U0768,2024-06-30,Organic Search,Campaign B,Visitor,1,0,0,0,0,149,Tablet,India
+U0062,2024-06-30,Organic Search,Campaign B,Visitor,1,0,0,0,0,254,Desktop,India
+U0369,2024-06-30,Email,Campaign A,Visitor,1,0,0,0,0,208,Desktop,United States
+U1200,2024-06-30,Organic Search,Campaign C,Visitor,1,0,0,0,0,160,Mobile,India
